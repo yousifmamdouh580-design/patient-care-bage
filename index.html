@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="apple-touch-icon" href="/icon-192.png">
+<meta name="theme-color" content="#0f7b8c">
+<title>حقيبة رعاية مرضى القلب المفتوح</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem("hc_t");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<style>
+:root{--bg:#f2f8f9;--card:#ffffff;--ink:#0d2f3a;--mute:#4d6b75;--brand:#0f7b8c;--deep:#08323f;--red:#d62839;--line:#d4e4e8;--hero1:#08323f;--hero2:#0b4a58;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#071a21;--card:#0d2a34;--ink:#e6f3f5;--mute:#9bbac2;--brand:#4cc3d4;--line:#1d4250;--hero1:#051c24;--hero2:#0a3f4b}}
+:root[data-theme="dark"]{--bg:#071a21;--card:#0d2a34;--ink:#e6f3f5;--mute:#9bbac2;--brand:#4cc3d4;--line:#1d4250;--hero1:#051c24;--hero2:#0a3f4b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cairo',Tahoma,'Segoe UI',sans-serif;line-height:1.8}
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;text-align:center;padding:48px 20px 64px}
+.hero svg.bg{position:absolute;inset:0;width:100%;height:100%;opacity:.32}
+.hero>*:not(svg){position:relative}
+.logo{width:104px;height:104px;margin:0 auto 12px;display:block}
+h1{font-size:clamp(28px,6vw,46px);font-weight:800;margin:0 0 8px;line-height:1.35}
+.slogan{max-width:560px;margin:0 auto;font-size:clamp(16px,3.4vw,20px);font-weight:600;color:#cdeff4}
+.slogan b{display:block;color:#fff;font-size:1.1em}
+main{max-width:920px;margin:-34px auto 0;padding:0 16px 24px;position:relative}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.item{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-decoration:none;color:var(--ink);font-weight:600;font-size:18px;box-shadow:0 6px 18px rgba(8,50,63,.1);transition:transform .15s,border-color .15s}
+.item:hover,.item:focus-visible{transform:translateY(-2px);border-color:var(--brand);outline:none}
+.ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--brand);color:#fff;display:grid;place-items:center;font-size:22px}
+.item small{display:block;font-weight:400;color:var(--mute);font-size:13px;line-height:1.5}
+.sos{background:var(--red);color:#fff;text-align:center;padding:18px 16px calc(18px + env(safe-area-inset-bottom,0px));margin-top:24px}
+.sos a{color:#fff;font-size:34px;font-weight:800;text-decoration:none;letter-spacing:2px;display:inline-block;margin:0 8px}
+.sos span{font-size:17px;font-weight:600}
+.pulse{display:inline-block;width:12px;height:12px;border-radius:50%;background:#fff;margin-inline-start:8px;animation:p 1.4s infinite}
+@keyframes p{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}100%{box-shadow:0 0 0 14px rgba(255,255,255,0)}}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}.item{transition:none}}
+/* subpage */
+#sub{display:none}
+.top{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;padding:22px 20px 40px}
+.top a.back{color:#fff;text-decoration:none;font-weight:600;border:1px solid rgba(255,255,255,.5);padding:6px 14px;border-radius:20px;display:inline-block}
+.top h2{margin:14px 0 0;font-size:clamp(24px,5vw,34px);font-weight:800}
+.box{max-width:820px;margin:-20px auto 0;padding:0 16px 30px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:14px}
+.panel h3{margin:0 0 6px;color:var(--brand);font-size:19px}
+.panel p,.panel li{color:var(--ink);margin:4px 0}
+.panel ul{padding-inline-start:20px;margin:6px 0}
+.video{aspect-ratio:16/9;border:2px dashed var(--brand);border-radius:12px;display:grid;place-items:center;text-align:center;color:var(--mute);padding:12px}
+.video b{display:block;color:var(--brand);font-size:36px;line-height:1.2}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px;text-align:center}
+th{background:var(--brand);color:#fff}
+.scroll{overflow-x:auto}
+label{display:block;font-weight:600;margin:10px 0 0}
+input{width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px}
+input:focus{outline:2px solid var(--brand)}
+.btn{font:inherit;font-weight:700;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:10px 22px;margin-top:14px;cursor:pointer}
+.err{color:var(--red);font-weight:600;min-height:1.6em}
+.row{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line);padding:6px 0;flex-wrap:wrap}
+.hero>a.acct{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px;z-index:2;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.65);color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:6px 14px;border-radius:22px;backdrop-filter:blur(4px)}
+.hero>a.acct:hover,.hero>a.acct:focus-visible{background:rgba(255,255,255,.3);outline:none}
+.bwrap{display:grid;place-items:center;padding:18px 0}
+#bc{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7fe0ee,var(--brand));transform:scale(.6);box-shadow:0 0 30px rgba(15,123,140,.45)}
+#bt{font-weight:800;font-size:20px;color:var(--brand);margin:14px 0 4px;min-height:1.8em}
+.wbtn{font:inherit;font-weight:700;background:#fff;color:var(--red);border:0;border-radius:22px;padding:6px 16px;cursor:pointer;margin:6px 8px;vertical-align:middle}
+.wbox{background:var(--card);color:var(--ink);border-radius:12px;margin:12px auto 0;max-width:720px;text-align:right;padding:12px 14px;font-size:16px;font-weight:400}
+.wbox a{color:var(--brand);font-size:inherit;font-weight:600;margin:0;letter-spacing:0}
+.wbox span{font-size:inherit;font-weight:400}
+.vs{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;border-radius:14px;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px}
+.ve{font-size:64px;line-height:1.1}
+.ve.pop{animation:pop .5s}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+.vt{font-weight:800;font-size:22px;margin:10px 0 4px}
+.vc{font-size:16px;max-width:520px}
+.vbar{height:6px;background:var(--line);border-radius:3px;margin-top:10px}
+.vbar i{display:block;height:100%;width:0;background:var(--brand);border-radius:3px;transition:width .4s}
+.vctl{display:flex;align-items:center;gap:12px;margin-top:6px}
+.vctl .btn{margin:6px 0 0}
+.staffbox{background:var(--deep);border-radius:12px;padding:14px 16px;margin:10px 0;text-align:center}
+.staffbox b{display:block;color:#cdeff4;margin-bottom:4px}
+.staffbox a{display:block;color:#fff;font-size:24px;font-weight:800;text-decoration:none;direction:ltr;letter-spacing:1px}
+.hero>button.thm{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:14px;z-index:2;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.65);color:#fff;font:inherit;font-size:18px;line-height:1;padding:6px 12px;border-radius:22px;cursor:pointer;backdrop-filter:blur(4px)}
+.hero>button.thm:hover,.hero>button.thm:focus-visible{background:rgba(255,255,255,.3);outline:none}
+.sos small.hint{display:block;font-size:13px;opacity:.95;margin-top:2px;font-weight:600}
+.nbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:14px;box-shadow:0 6px 18px rgba(8,50,63,.1)}
+.nbox h3{margin:0 0 6px;color:var(--brand);font-size:18px}
+.nbox p{margin:4px 0 8px}
+.ni{border-inline-start:6px solid var(--brand);background:var(--bg);border-radius:8px;padding:8px 10px;margin:6px 0;font-size:15px}
+.ni.r{border-color:var(--red);background:rgba(214,40,57,.1)}
+.ni.a{border-color:#e0a800;background:rgba(224,168,0,.12)}
+.ni.g{border-color:#2e9e5b;background:rgba(46,158,91,.1)}
+.ni a.nl{display:block;margin-top:4px;font-weight:700;color:var(--brand);text-decoration:none}
+.ni.r a.nl{color:var(--red)}
+.hero>button.bell{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));left:68px;z-index:2;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.65);color:#fff;font:inherit;font-size:18px;line-height:1;padding:6px 12px;border-radius:22px;cursor:pointer;backdrop-filter:blur(4px)}
+.hero>button.bell:hover,.hero>button.bell:focus-visible{background:rgba(255,255,255,.3);outline:none}
+.bdg{position:absolute;top:-7px;right:-5px;min-width:18px;height:18px;border-radius:9px;background:#e0a800;color:#fff;font-size:11px;font-weight:800;line-height:18px;text-align:center;display:none;padding:0 4px}
+.bdg.r{background:var(--red)}
+.npop{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:70;display:none;align-items:flex-start;justify-content:center;padding:calc(56px + env(safe-area-inset-top,0px)) 12px 12px}
+.ncard{background:var(--card);color:var(--ink);border-radius:14px;width:100%;max-width:460px;max-height:80vh;overflow-y:auto;box-shadow:0 12px 36px rgba(0,0,0,.35)}
+.nhead{display:flex;justify-content:space-between;align-items:center;background:var(--brand);color:#fff;padding:10px 14px;border-radius:14px 14px 0 0;position:sticky;top:0}
+.nhead button{background:none;border:0;color:#fff;font-size:18px;cursor:pointer}
+.ncard .nbox{border:0;box-shadow:none;margin:0;padding:12px 14px}
+</style>
+</head>
+<body>
+<noscript><div dir="rtl" style="padding:12px;background:#fff3cd;color:#664d03;text-align:center">يلزم تفعيل JavaScript لتشغيل نماذج الحسابات والتسجيل والتنبيهات. فعّل JavaScript في المتصفح ثم أعد تحميل الصفحة.</div></noscript>
+
+<div id="home">
+<header class="hero">
+<svg class="bg" viewBox="0 0 1074 740" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 210 0 L 210 205 C 210 285 160 338 80 338 L 0 338"/>
+<path d="M 78 340 L 78 468 C 78 560 160 612 250 612 C 345 612 425 525 425 395 L 425 383"/>
+<path d="M 473 335 C 473 361.5 451.5 383 425 383 C 398.5 383 377 361.5 377 335 C 377 308.5 398.5 287 425 287 C 451.5 287 473 308.5 473 335 Z"/>
+<path d="M 450 335 C 450 348.8 438.8 360 425 360 C 411.2 360 400 348.8 400 335 C 400 321.2 411.2 310 425 310 C 438.8 310 450 321.2 450 335 Z"/>
+<path d="M 915 397.4 C 915 397.4 915 397.2 915 397 C 915 396.7 915 396.3 915.1 395.7 C 915.1 395.2 915.2 394.5 915.3 393.6 C 915.4 392.8 915.5 391.9 915.7 390.8 C 915.8 389.7 916 388.5 916.3 387.2 C 916.6 385.9 916.9 384.5 917.2 383 C 917.6 381.5 918 379.9 918.5 378.2 C 919 376.5 919.5 374.7 920.2 372.9 C 920.8 371.1 921.5 369.2 922.3 367.2 C 923 365.3 923.9 363.3 924.8 361.2 C 925.7 359.2 926.7 357.1 927.8 355.1 C 928.9 353 930.1 350.9 931.4 348.8 C 932.6 346.7 934 344.6 935.4 342.6 C 936.8 340.6 938.4 338.5 940 336.5 C 941.6 334.6 943.2 332.6 945 330.8 C 946.8 328.9 948.6 327.1 950.5 325.3 C 952.5 323.6 954.5 321.9 956.5 320.4 C 958.6 318.8 960.7 317.3 962.9 316 C 965.1 314.6 967.4 313.4 969.7 312.2 C 972.1 311.1 974.4 310.1 976.9 309.2 C 979.3 308.3 981.8 307.6 984.3 307 C 986.8 306.4 989.4 305.9 991.9 305.6 C 994.5 305.2 997.1 305 999.8 305 C 1002.4 305 1005 305.1 1007.7 305.3 C 1010.3 305.6 1013 306 1015.6 306.6 C 1018.2 307.1 1020.9 307.9 1023.5 308.7 C 1026.1 309.6 1028.7 310.6 1031.2 311.7 C 1033.8 312.9 1036.3 314.2 1038.8 315.6 C 1041.3 317.1 1043.7 318.7 1046.1 320.4 C 1048.4 322.1 1050.8 323.9 1053 325.9 C 1055.2 327.8 1057.4 329.9 1059.5 332.1 C 1061.6 334.3 1063.6 336.6 1065.5 339.1 C 1067.5 341.5 1069.3 344 1071 346.6 C 1072.7 349.2 1074.4 351.9 1075.9 354.7 C 1077.4 357.4 1078.8 360.3 1080.1 363.2 C 1081.4 366.2 1082.6 369.2 1083.6 372.2 C 1084.7 375.2 1085.6 378.3 1086.4 381.5 C 1087.2 384.6 1087.9 387.8 1088.4 391.1 C 1088.9 394.3 1089.3 397.5 1089.6 400.8 C 1089.9 404.1 1090 407.4 1090 410.7 C 1090 414.1 1089.9 417.4 1089.6 420.7 C 1089.3 424.1 1088.9 427.4 1088.4 430.7 C 1087.9 434.1 1087.2 437.4 1086.4 440.8 C 1085.6 444.1 1084.7 447.4 1083.6 450.7 C 1082.6 454 1081.4 457.3 1080.1 460.6 C 1078.8 463.9 1077.4 467.1 1075.9 470.3 C 1074.4 473.6 1072.7 476.8 1071 480 C 1069.3 483.2 1067.5 486.3 1065.5 489.5 C 1063.6 492.6 1061.6 495.7 1059.5 498.8 C 1057.4 501.9 1055.2 505 1053 508 C 1050.8 511 1048.4 514 1046.1 517 C 1043.7 520 1041.3 523 1038.8 525.9 C 1036.3 528.8 1033.8 531.8 1031.2 534.6 C 1028.7 537.5 1026.1 540.4 1023.5 543.2 C 1020.9 546.1 1018.2 548.9 1015.6 551.7 C 1013 554.5 1010.3 557.3 1007.7 560.1 C 1005 562.8 1002.4 565.6 999.8 568.3 C 997.1 571 994.5 573.7 991.9 576.4 C 989.4 579.1 986.8 581.8 984.3 584.4 C 981.8 587.1 979.3 589.7 976.9 592.3 C 974.4 594.9 972.1 597.5 969.7 600.1 C 967.4 602.7 965.1 605.2 962.9 607.7 C 960.7 610.3 958.6 612.8 956.5 615.2 C 954.5 617.7 952.5 620.1 950.5 622.6 C 948.6 625 946.8 627.3 945 629.7 C 943.2 632 941.6 634.3 940 636.6 C 938.4 638.9 936.8 641.1 935.4 643.3 C 934 645.4 932.6 647.6 931.4 649.6 C 930.1 651.7 928.9 653.7 927.8 655.7 C 926.7 657.6 925.7 659.5 924.8 661.4 C 923.9 663.2 923 665 922.3 666.7 C 921.5 668.4 920.8 670 920.2 671.5 C 919.5 673.1 919 674.6 918.5 675.9 C 918 677.3 917.6 678.6 917.2 679.8 C 916.9 681 916.6 682.2 916.3 683.2 C 916 684.2 915.8 685.1 915.7 686 C 915.5 686.8 915.4 687.5 915.3 688.1 C 915.2 688.8 915.1 689.3 915.1 689.7 C 915 690.1 915 690.5 915 690.7 C 915 690.9 915 691 915 691 C 915 691 915 690.9 915 690.7 C 915 690.5 915 690.1 914.9 689.7 C 914.9 689.3 914.8 688.8 914.7 688.1 C 914.6 687.5 914.5 686.8 914.3 686 C 914.2 685.1 914 684.2 913.7 683.2 C 913.4 682.2 913.1 681 912.8 679.8 C 912.4 678.6 912 677.3 911.5 675.9 C 911 674.6 910.5 673.1 909.8 671.5 C 909.2 670 908.5 668.4 907.7 666.7 C 907 665 906.1 663.2 905.2 661.4 C 904.3 659.5 903.3 657.6 902.2 655.7 C 901.1 653.7 899.9 651.7 898.6 649.6 C 897.4 647.6 896 645.4 894.6 643.3 C 893.2 641.1 891.6 638.9 890 636.6 C 888.4 634.3 886.8 632 885 629.7 C 883.2 627.3 881.4 625 879.5 622.6 C 877.5 620.1 875.5 617.7 873.5 615.2 C 871.4 612.8 869.3 610.3 867.1 607.7 C 864.9 605.2 862.6 602.7 860.3 600.1 C 857.9 597.5 855.6 594.9 853.1 592.3 C 850.7 589.7 848.2 587.1 845.7 584.4 C 843.2 581.8 840.6 579.1 838.1 576.4 C 835.5 573.7 832.9 571 830.2 568.3 C 827.6 565.6 825 562.8 822.3 560.1 C 819.7 557.3 817 554.5 814.4 551.7 C 811.8 548.9 809.1 546.1 806.5 543.2 C 803.9 540.4 801.3 537.5 798.8 534.6 C 796.2 531.8 793.7 528.8 791.2 525.9 C 788.7 523 786.3 520 783.9 517 C 781.6 514 779.2 511 777 508 C 774.8 505 772.6 501.9 770.5 498.8 C 768.4 495.7 766.4 492.6 764.5 489.5 C 762.5 486.3 760.7 483.2 759 480 C 757.3 476.8 755.6 473.6 754.1 470.3 C 752.6 467.1 751.2 463.9 749.9 460.6 C 748.6 457.3 747.4 454 746.4 450.7 C 745.3 447.4 744.4 444.1 743.6 440.8 C 742.8 437.4 742.1 434.1 741.6 430.7 C 741.1 427.4 740.7 424.1 740.4 420.7 C 740.1 417.4 740 414.1 740 410.7 C 740 407.4 740.1 404.1 740.4 400.8 C 740.7 397.5 741.1 394.3 741.6 391.1 C 742.1 387.8 742.8 384.6 743.6 381.5 C 744.4 378.3 745.3 375.2 746.4 372.2 C 747.4 369.2 748.6 366.2 749.9 363.2 C 751.2 360.3 752.6 357.4 754.1 354.7 C 755.6 351.9 757.3 349.2 759 346.6 C 760.7 344 762.5 341.5 764.5 339.1 C 766.4 336.6 768.4 334.3 770.5 332.1 C 772.6 329.9 774.8 327.8 777 325.9 C 779.2 323.9 781.6 322.1 783.9 320.4 C 786.3 318.7 788.7 317.1 791.2 315.6 C 793.7 314.2 796.2 312.9 798.8 311.7 C 801.3 310.6 803.9 309.6 806.5 308.7 C 809.1 307.9 811.8 307.1 814.4 306.6 C 817 306 819.7 305.6 822.3 305.3 C 825 305.1 827.6 305 830.2 305 C 832.9 305 835.5 305.2 838.1 305.6 C 840.6 305.9 843.2 306.4 845.7 307 C 848.2 307.6 850.7 308.3 853.1 309.2 C 855.6 310.1 857.9 311.1 860.3 312.2 C 862.6 313.4 864.9 314.6 867.1 316 C 869.3 317.3 871.4 318.8 873.5 320.4 C 875.5 321.9 877.5 323.6 879.5 325.3 C 881.4 327.1 883.2 328.9 885 330.8 C 886.8 332.6 888.4 334.6 890 336.5 C 891.6 338.5 893.2 340.6 894.6 342.6 C 896 344.6 897.4 346.7 898.6 348.8 C 899.9 350.9 901.1 353 902.2 355.1 C 903.3 357.1 904.3 359.2 905.2 361.2 C 906.1 363.3 907 365.3 907.7 367.2 C 908.5 369.2 909.2 371.1 909.8 372.9 C 910.5 374.7 911 376.5 911.5 378.2 C 912 379.9 912.4 381.5 912.8 383 C 913.1 384.5 913.4 385.9 913.7 387.2 C 914 388.5 914.2 389.7 914.3 390.8 C 914.5 391.9 914.6 392.8 914.7 393.6 C 914.8 394.5 914.9 395.2 914.9 395.7 C 915 396.3 915 396.7 915 397 C 915 397.2 915 397.4 915 397.4 Z"/>
+<path d="M 150 745 L 262 745 L 287 690 L 312 745 L 362 745 L 385 633 L 412 745 L 540 745"/>
+</svg>
+<button class="thm" id="thm" aria-label="تبديل الوضع الليلي والنهاري">🌙</button>
+<button class="bell" id="bell" aria-label="إشعاراتي">🔔<span id="bdg" class="bdg"></span></button>
+<a class="acct" href="#account">👤 حساب المريض</a>
+<svg class="logo" viewBox="0 0 200 200" role="img" aria-label="شعار حقيبة رعاية القلب"><circle cx="100" cy="100" r="100" fill="#fff"/><path d="M 101 86.2 C 101 86.2 101 86.2 101 86 C 101 85.9 101 85.7 101.1 85.5 C 101.1 85.3 101.1 85 101.2 84.6 C 101.2 84.3 101.3 83.8 101.4 83.4 C 101.5 82.9 101.7 82.4 101.8 81.9 C 102 81.4 102.2 80.8 102.4 80.2 C 102.6 79.6 102.9 79 103.2 78.3 C 103.5 77.7 103.8 77 104.2 76.3 C 104.6 75.6 105 74.9 105.4 74.3 C 105.9 73.6 106.4 72.9 106.9 72.2 C 107.5 71.6 108.1 70.9 108.7 70.3 C 109.3 69.7 110 69.1 110.6 68.5 C 111.3 67.9 112.1 67.4 112.8 66.9 C 113.6 66.4 114.4 65.9 115.2 65.6 C 116.1 65.2 116.9 64.8 117.8 64.5 C 118.7 64.2 119.6 64 120.5 63.8 C 121.4 63.7 122.4 63.5 123.3 63.5 C 124.2 63.5 125.2 63.5 126.2 63.6 C 127.1 63.6 128.1 63.8 129 64 C 130 64.2 130.9 64.5 131.9 64.9 C 132.8 65.2 133.7 65.6 134.6 66.1 C 135.5 66.6 136.4 67.1 137.2 67.7 C 138.1 68.3 138.9 68.9 139.6 69.6 C 140.4 70.3 141.2 71.1 141.9 71.9 C 142.6 72.7 143.2 73.5 143.8 74.4 C 144.4 75.2 145 76.2 145.5 77.1 C 145.9 78 146.4 79 146.8 80 C 147.1 81 147.5 82 147.7 83.1 C 148 84.1 148.2 85.2 148.3 86.3 C 148.4 87.3 148.5 88.4 148.5 89.5 C 148.5 90.6 148.4 91.7 148.3 92.8 C 148.2 93.9 148 95 147.7 96.1 C 147.5 97.2 147.1 98.3 146.8 99.3 C 146.4 100.4 145.9 101.5 145.5 102.6 C 145 103.7 144.4 104.7 143.8 105.8 C 143.2 106.8 142.6 107.9 141.9 108.9 C 141.2 109.9 140.4 110.9 139.6 111.9 C 138.9 113 138.1 113.9 137.2 114.9 C 136.4 115.9 135.5 116.9 134.6 117.9 C 133.7 118.8 132.8 119.8 131.9 120.7 C 130.9 121.7 130 122.6 129 123.5 C 128.1 124.4 127.1 125.4 126.2 126.3 C 125.2 127.2 124.2 128.1 123.3 129 C 122.4 129.9 121.4 130.7 120.5 131.6 C 119.6 132.5 118.7 133.4 117.8 134.2 C 116.9 135.1 116.1 135.9 115.2 136.8 C 114.4 137.6 113.6 138.4 112.8 139.2 C 112.1 140.1 111.3 140.9 110.6 141.7 C 110 142.4 109.3 143.2 108.7 144 C 108.1 144.7 107.5 145.5 106.9 146.2 C 106.4 146.9 105.9 147.6 105.4 148.3 C 105 149 104.6 149.7 104.2 150.3 C 103.8 150.9 103.5 151.5 103.2 152.1 C 102.9 152.7 102.6 153.2 102.4 153.7 C 102.2 154.2 102 154.7 101.8 155.1 C 101.7 155.6 101.5 156 101.4 156.3 C 101.3 156.7 101.2 157 101.2 157.3 C 101.1 157.5 101.1 157.8 101.1 157.9 C 101 158.1 101 158.3 101 158.4 C 101 158.5 101 158.5 101 158.5 C 101 158.5 101 158.5 101 158.4 C 101 158.3 101 158.1 100.9 157.9 C 100.9 157.8 100.9 157.5 100.8 157.3 C 100.8 157 100.7 156.7 100.6 156.3 C 100.5 156 100.3 155.6 100.2 155.1 C 100 154.7 99.8 154.2 99.6 153.7 C 99.4 153.2 99.1 152.7 98.8 152.1 C 98.5 151.5 98.2 150.9 97.8 150.3 C 97.4 149.7 97 149 96.6 148.3 C 96.1 147.6 95.6 146.9 95.1 146.2 C 94.5 145.5 93.9 144.7 93.3 144 C 92.7 143.2 92 142.4 91.4 141.7 C 90.7 140.9 89.9 140.1 89.2 139.2 C 88.4 138.4 87.6 137.6 86.8 136.8 C 85.9 135.9 85.1 135.1 84.2 134.2 C 83.3 133.4 82.4 132.5 81.5 131.6 C 80.6 130.7 79.6 129.9 78.7 129 C 77.8 128.1 76.8 127.2 75.8 126.3 C 74.9 125.4 73.9 124.4 73 123.5 C 72 122.6 71.1 121.7 70.1 120.7 C 69.2 119.8 68.3 118.8 67.4 117.9 C 66.5 116.9 65.6 115.9 64.8 114.9 C 63.9 113.9 63.1 113 62.4 111.9 C 61.6 110.9 60.8 109.9 60.1 108.9 C 59.4 107.9 58.8 106.8 58.2 105.8 C 57.6 104.7 57 103.7 56.5 102.6 C 56.1 101.5 55.6 100.4 55.2 99.3 C 54.9 98.3 54.5 97.2 54.3 96.1 C 54 95 53.8 93.9 53.7 92.8 C 53.6 91.7 53.5 90.6 53.5 89.5 C 53.5 88.4 53.6 87.3 53.7 86.3 C 53.8 85.2 54 84.1 54.3 83.1 C 54.5 82 54.9 81 55.2 80 C 55.6 79 56.1 78 56.5 77.1 C 57 76.2 57.6 75.2 58.2 74.4 C 58.8 73.5 59.4 72.7 60.1 71.9 C 60.8 71.1 61.6 70.3 62.4 69.6 C 63.1 68.9 63.9 68.3 64.8 67.7 C 65.6 67.1 66.5 66.6 67.4 66.1 C 68.3 65.6 69.2 65.2 70.1 64.9 C 71.1 64.5 72 64.2 73 64 C 73.9 63.8 74.9 63.6 75.8 63.6 C 76.8 63.5 77.8 63.5 78.7 63.5 C 79.6 63.5 80.6 63.7 81.5 63.8 C 82.4 64 83.3 64.2 84.2 64.5 C 85.1 64.8 85.9 65.2 86.8 65.6 C 87.6 65.9 88.4 66.4 89.2 66.9 C 89.9 67.4 90.7 67.9 91.4 68.5 C 92 69.1 92.7 69.7 93.3 70.3 C 93.9 70.9 94.5 71.6 95.1 72.2 C 95.6 72.9 96.1 73.6 96.6 74.3 C 97 74.9 97.4 75.6 97.8 76.3 C 98.2 77 98.5 77.7 98.8 78.3 C 99.1 79 99.4 79.6 99.6 80.2 C 99.8 80.8 100 81.4 100.2 81.9 C 100.3 82.4 100.5 82.9 100.6 83.4 C 100.7 83.8 100.8 84.3 100.8 84.6 C 100.9 85 100.9 85.3 100.9 85.5 C 101 85.7 101 85.9 101 86 C 101 86.2 101 86.2 101 86.2 Z" fill="#d62839"/><path d="M30.6 94.9 L73.5 94.9 L81.6 77.6 L99.0 120.4 L110.2 94.9 L173.4 94.9" fill="none" stroke="#0b2f3a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h1>حقيبة رعاية مرضى القلب المفتوح</h1>
+<p class="slogan"><b>رعايتك لا تنتهي بخروجك من المستشفى</b>صحتك مسؤوليتنا معًا</p>
+</header>
+
+<main>
+<nav class="grid" id="grid" aria-label="أقسام الحقيبة">
+<a class="item" href="#welcome"><span class="ic">👋</span><span>مرحبًا بك<small>عن الحقيبة وأهدافها ومكوناتها</small></span></a>
+<a class="item" href="#recovery"><span class="ic">❤️</span><span>التعافي بعد جراحة القلب<small>مسؤوليتك ومسؤولية مرافقك في البيت</small></span></a>
+<a class="item" href="#wound"><span class="ic">🩹</span><span>العناية بالجرح<small>الوقاية من التهاب الجرح</small></span></a>
+<a class="item" href="#meds"><span class="ic">💊</span><span>الأدوية وجدول المواعيد<small>مواعيد الدواء والمراجعات</small></span></a>
+<a class="item" href="#nutrition"><span class="ic">🥗</span><span>التغذية الصحية<small>تعليمات الغذاء بعد الجراحة</small></span></a>
+<a class="item" href="#activity"><span class="ic">🚶</span><span>النشاط والحركة<small>نشاط آمن حسب تعليمات الوحدة</small></span></a>
+<a class="item" href="#breathing"><span class="ic">🫁</span><span>تدريبات تحسين جودة التنفس<small>تمارين لتقوية الرئتين</small></span></a>
+<a class="item" href="#danger"><span class="ic">⚠️</span><span>تسجيل الأعراض اليومي وعلامات الخطر<small>سجّل أعراضك كل يوم وتعرّف على علامات الخطر</small></span></a>
+<a class="item" href="#rating"><span class="ic">⭐</span><span>تقييم الاستفادة<small>رضاك وسهولة الاستخدام</small></span></a>
+<a class="item" href="#contact"><span class="ic">📞</span><span>متابعة المريض وطرق التواصل<small>نحن بجانبك دائمًا</small></span></a>
+</nav>
+</main>
+
+<footer class="sos">
+<span>رقم الطوارئ<i class="pulse"></i></span>
+<a href="tel:123" aria-label="اتصل بالإسعاف 123">123</a><small class="hint">اضغط للاتصال بالإسعاف</small>
+<button id="wbtn" class="wbtn" style="display:none">⚠️ رسائل تحذيرية <b id="wn">0</b></button>
+<div id="wbox" class="wbox" style="display:none"></div>
+<p style="margin:12px 0 0;font-size:13px;opacity:.9">إعداد وتصميم: كلية تمريض جامعة الفيوم</p>
+<a href="#settings" style="font-size:13px;margin:6px 0 0;letter-spacing:0;font-weight:600;opacity:.9;display:inline-block">دخول طاقم العمل</a>
+</footer>
+</div>
+
+<div id="sub">
+<div class="top"><a class="back" href="#">‹ الرئيسية</a><h2 id="st"></h2></div>
+<div class="box" id="sb"></div>
+<div class="sos">
+<span>للطوارئ اتصل</span><a href="tel:123" aria-label="اتصل بالإسعاف 123">123</a><small class="hint">اضغط للاتصال بالإسعاف</small>
+</div>
+</div>
+
+<div id="npop" class="npop" style="display:none"><div class="ncard" role="dialog" aria-label="إشعاراتي"><div class="nhead"><b>🔔 إشعاراتي وما يجب فعله</b><button id="nx" aria-label="إغلاق">✕</button></div><div id="nbox" class="nbox" aria-live="polite"></div></div></div>
+
+<script>
+/* تشخيص مبكر: إظهار الخطأ البرمجي بدل ترك الصفحة تبدو فارغة */
+(function(){window.addEventListener('error',function(ev){try{var box=document.getElementById('hc-js-error');if(!box){box=document.createElement('div');box.id='hc-js-error';box.dir='rtl';box.style.cssText='position:fixed;z-index:99999;bottom:8px;left:8px;right:8px;background:#fff3cd;color:#664d03;border:1px solid #ffecb5;border-radius:10px;padding:10px 12px;font:14px Tahoma,sans-serif;box-shadow:0 4px 18px #0003';document.body.appendChild(box);}box.textContent='حدث خطأ في تشغيل بعض وظائف الموقع. حدّث الصفحة، وإذا استمر الخطأ أرسل هذه الرسالة للدعم: '+(ev.message||'خطأ JavaScript');}catch(_){}});})();
+</script>
+<script>
+// ===== نصوص الأقسام وتعليماتها =====
+// عدّل النص داخل الأقواس فقط. لكل قسم:  id (لا تغيّره) ، ic أيقونة ، t العنوان ، d الوصف الصغير ، b محتوى الصفحة (HTML).
+// مهم: لا تحذف عناصر مثل <div id="wv"></div> أو <div id="ml"></div> فهي أماكن الفيديو والجداول والنماذج.
+// بعد التعديل ارفع الملف إلى GitHub فيُنشر تلقائيًا.
+var S=[
+{id:'welcome',ic:'👋',t:'مرحبًا بك',d:'عن الحقيبة وأهدافها ومكوناتها',
+ b:'<div id="wv"></div><div class="panel"><h3>مقدمة</h3><p>هذه حقيبة الخروج الإرشادية الذكية، تُسلَّم لك عند الخروج من المستشفى بعد جراحة القلب المفتوح، ويُشرح محتواها لك ولمرافقك في جلسة تثقيف قصيرة (15 إلى 20 دقيقة). الشرح الشفهي وحده قد يُنسى مع التوتر والألم وتأثير التخدير، لذلك تبقى الحقيبة مرجعك في البيت.</p></div><div class="panel"><h3>أهداف الحقيبة</h3><ul><li>تعزيز رعايتك الذاتية: الجرح والتنفس والأدوية والنشاط</li><li>الوقاية من المضاعفات التي يمكن تجنبها، مثل التهاب الجرح ومضاعفات الرئة</li><li>الالتزام بالأدوية، ومنها مميعات الدم وأدوية الضغط والقلب</li><li>الإبلاغ المبكر عن علامات الخطر</li><li>تقليل احتمال إعادة الدخول إلى المستشفى خلال أول 30 يومًا</li></ul></div><div class="panel"><h3>مكونات الحقيبة</h3><ul><li>كتيب إرشادي مصوّر بالعربية</li><li>بطاقة علامات الخطر (إشارة المرور)</li><li>جدول الأدوية الملوّن مع خانة تأشير يومية</li><li>منظّم أدوية أسبوعي</li><li>مقوّي التنفس (Incentive Spirometer) مع ورقة التعليمات</li><li>وسادة دعم الصدر</li><li>سجل المتابعة اليومي: الوزن والنبض والضغط والحرارة والألم وحالة الجرح</li><li>مجموعة العناية بالجرح</li><li>ميزان حرارة رقمي</li><li>كارت التواصل: أرقام الوحدة والطوارئ وموعد المتابعة</li><li>رمز QR لهذه الصفحة ونموذج تسجيل الأعراض</li></ul><p style="color:var(--mute);font-size:14px">قد تختلف بعض المكونات حسب ما توفره الوحدة.</p></div><div class="panel"><h3>تنبيه مهم</h3><p>الحقيبة لا تغني عن الرعاية الطبية. محتواها مراجَع من الطبيب المعالج، وعند ظهور أي عرض خطر اتصل بالمستشفى.</p></div>'},
+{id:'recovery',ic:'❤️',t:'التعافي بعد جراحة القلب',d:'مسؤوليتك ومسؤولية مرافقك في البيت',
+ b:'<div class="panel"><h3>أنت في مرحلة تعافٍ مهمة</h3><p>بعد الخروج تتحمل أنت ومرافقك مسؤولية العناية بالجرح، والأدوية، والنشاط، وتمارين التنفس، وملاحظة علامات الخطر.</p></div><div class="panel"><h3>أول 30 يومًا</h3><p>هذه هي فترة المتابعة الأساسية بعد الخروج. سجّل قراءاتك يوميًا في سجل المتابعة: الوزن والنبض والضغط والحرارة والألم وحالة الجرح، وأطلع الطبيب عليه في موعد المتابعة.</p></div><div class="panel"><h3>تعليمات تحددها وحدة القلب</h3><p>هذه التفاصيل يحددها بروتوكول الوحدة ويعتمدها الجراح، فاسأل الفريق واكتبها هنا وفي كارت التواصل:</p><ul><li>مدة منع حمل الأوزان: — (يحددها الطبيب)</li><li>مدة منع القيادة: — (يحددها الطبيب)</li><li>الجرعات الدوائية: في جدول الأدوية</li></ul></div><div id="rcv"></div>'},
+{id:'wound',ic:'🩹',t:'العناية بالجرح',d:'الوقاية من التهاب الجرح',
+ b:'<div class="panel"><h3>الهدف: منع العدوى</h3><p>قد يكون لديك جرح في الصدر (القص) وجرح في الساق، وكلاهما معرّض للالتهاب إذا لم يُعتنَ به.</p></div><div class="panel"><h3>خطوات العناية</h3><ul><li>اتبع الخطوات المصورة في الكتيب وبروتوكول المستشفى</li><li>اغسل يديك جيدًا قبل لمس الجرح أو تغيير الضماد</li><li>استخدم الشاش المعقم والمطهّر الموجودين في مجموعة العناية بالجرح فقط، وبالطريقة التي شرحها الفريق</li><li>لا تضع على الجرح أي مادة أخرى دون سؤال الفريق</li><li>افحص الجرح يوميًا وسجّل حالته في سجل المتابعة</li><li>قِس حرارتك يوميًا بميزان الحرارة الرقمي وسجّلها، فالحمى قد تكون علامة مبكرة على العدوى</li></ul></div><div class="panel" style="border-color:var(--red)"><h3 style="color:var(--red)">اتصل بالمستشفى إذا ظهر</h3><ul><li>إفرازات من الجرح</li><li>ارتفاع في درجة الحرارة</li><li>أي تغيّر مقلق في الجرح</li></ul></div><div id="wdv"></div>'},
+{id:'meds',ic:'💊',t:'الأدوية وجدول المواعيد',d:'مواعيد الدواء والمراجعات',
+ b:'<div id="ml"></div><div class="panel"><h3>تذكير</h3><ul><li>الالتزام بالأدوية مهم جدًا، خاصة مميعات الدم وأدوية الضغط والقلب، وإهماله من أسباب المضاعفات</li><li>اكتب اسم الدواء وجرعته ووقته، وضع علامة ✓ في خانة تم اليوم بعد كل جرعة</li><li>استخدم منظّم الأدوية الأسبوعي لتجنب نسيان الجرعات</li><li>الجرعات تحددها وصفة الطبيب وبروتوكول الوحدة؛ لا توقف دواءً ولا تغيّر جرعته دون الرجوع للطبيب</li><li>اكتب موعد المتابعة في جدول المواعيد وفي كارت التواصل</li></ul></div><div id="mv"></div>'},
+{id:'nutrition',ic:'🥗',t:'التغذية الصحية',d:'تعليمات الغذاء بعد الجراحة',
+ b:'<div class="panel"><h3>التغذية جزء من الكتيب الإرشادي</h3><p>اتبع التعليمات الغذائية المكتوبة في كتيب الحقيبة، فهي من بروتوكول وحدة القلب لحالتك.</p></div><div class="panel"><h3>تعليمات الوحدة الغذائية</h3><ul><li>ما يُنصح به: — (يُستكمل من كتيب الوحدة)</li><li>ما يجب تقليله أو تجنبه: — (يُستكمل من كتيب الوحدة)</li></ul><p style="color:var(--mute);font-size:14px">اسأل الفريق عن أي طعام أو مكمّل غذائي لا تتأكد منه، خاصة مع أدوية مميعات الدم.</p></div><div id="nv"></div>'},
+{id:'activity',ic:'🚶',t:'النشاط والحركة',d:'نشاط آمن حسب تعليمات الوحدة',
+ b:'<div class="panel"><h3>النوم والحركة</h3><p>النشاط والنوم والحركة جزء من الكتيب الإرشادي. ارجع إلى كتيب الحقيبة وإلى الفريق في كل ما يخص الحركة اليومية.</p></div><div class="panel"><h3>قيود يحددها بروتوكول الوحدة</h3><ul><li>مدة منع حمل الأوزان: — (يحددها الطبيب)</li><li>مدة منع القيادة: — (يحددها الطبيب)</li></ul></div><div class="panel"><h3>سجّل وراقب</h3><p>سجّل ما تشعر به من ألم أو تعب في سجل المتابعة اليومي، وأخبر الفريق بأي تغيّر.</p></div><div id="av"></div>'},
+{id:'breathing',ic:'🫁',t:'تدريبات تحسين جودة التنفس',d:'تمارين لتقوية الرئتين',
+ b:'<div class="panel"><h3>لماذا تمارين التنفس؟</h3><p>إهمال تمارين التنفس بعد الجراحة قد يسبب مضاعفات في الرئة، مثل انخماص جزء من الرئة والتهاب رئوي. التمارين تقي منها.</p></div><div class="panel"><h3>تمرين تنفس إرشادي</h3><p style="text-align:center">تابع الدائرة: شهيق، احبس النفس، ثم زفير ببطء.</p><div class="bwrap"><div id="bc"></div><div id="bt">جاهز</div><button class="btn" id="bb">ابدأ التمرين</button></div><p style="color:var(--mute);font-size:14px;text-align:center">الإيقاع هنا للتدرّب فقط، وعدد مرات التمرين ومدته كما علّمك فريق الوحدة.</p></div><div class="panel"><h3>مقوّي التنفس (Incentive Spirometer)</h3><ul><li>استخدمه مع ورقة التعليمات الموجودة في الحقيبة</li><li>التزم بعدد المرات والتوقيت اللذين شرحهما لك الفريق</li></ul></div><div class="panel"><h3>التنفس العميق والسعال الموجَّه</h3><ul><li>مارس التنفس العميق والسعال الموجَّه كما تدربت عليهما قبل الخروج</li><li>اضغط بوسادة دعم الصدر على القص عند السعال أو العطس لتقليل الألم ودعم الجرح</li></ul></div><div class="panel" style="border-color:var(--red)"><h3 style="color:var(--red)">تنبيه</h3><p>عند ضيق النفس أو ألم الصدر المفاجئ اتصل بالمستشفى أو اذهب للطوارئ فورًا.</p></div><div id="bv"></div>'},
+{id:'danger',ic:'⚠️',t:'تسجيل الأعراض اليومي وعلامات الخطر',d:'سجّل أعراضك كل يوم وتعرّف على علامات الخطر',
+ b:'<div id="sx"></div><div id="sa"></div><div class="panel" style="border-inline-start:8px solid #2e9e5b"><h3 style="color:#2e9e5b">أخضر: طبيعي</h3><p>لا توجد أعراض مقلقة. استمر في العناية اليومية وسجّل قراءاتك.</p></div><div class="panel" style="border-inline-start:8px solid #e0a800"><h3 style="color:#b88700">أصفر: اتصل بالمستشفى</h3><p>عند أي عرض يقلقك أو تغيّر في حالتك أو في الجرح، اتصل بوحدة القلب. أرقامها في كارت التواصل.</p></div><div class="panel" style="border-inline-start:8px solid var(--red)"><h3 style="color:var(--red)">أحمر: اذهب للطوارئ فورًا (123)</h3><p>مثل ألم الصدر المفاجئ وضيق النفس.</p></div><div class="panel"><h3>أعراض الخطر</h3><ul><li>ألم صدر مفاجئ</li><li>ضيق في النفس</li><li>ارتفاع الحرارة</li><li>إفرازات من الجرح</li><li>خفقان</li></ul><p>يحدد فريق الوحدة ما يدخل في كل لون على بطاقتك. وعند أي عرض خطر آخر اتصل بالمستشفى.</p></div><div id="dv"></div>'},
+{id:'rating',ic:'⭐',t:'تقييم الاستفادة',d:'رضاك وسهولة الاستخدام',
+ b:'<div class="panel"><h3>رضاك يهمنا</h3><p>شاركنا رأيك في الحقيبة وسهولة استخدامها من خلال الاستبيان التالي.</p></div><div id="rf"></div><div id="rv"></div>'},
+{id:'contact',ic:'📞',t:'متابعة المريض وطرق التواصل',d:'نحن بجانبك دائمًا',
+ b:'<div class="panel"><h3>طرق التواصل</h3><ul><li>الطوارئ: <a href="tel:123" style="color:var(--red);font-weight:800;font-size:22px;text-decoration:none">123</a></li><li>رقم وحدة القلب: — (موجود في كارت التواصل)</li></ul><div class="staffbox"><b>طاقم عمل الصفحة</b><a href="tel:01113467723">01113467723</a><a href="tel:01155636682">01155636682</a></div></div><div class="panel"><h3>المتابعة بعد الخروج</h3><p>يتواصل معك فريق الحقيبة بمكالمة أو رسالة واتساب في الأيام 3 و7 و14 و30 بعد الخروج للاطمئنان على حالتك. هذه متابعة بشرية مجدولة وليست نظامًا آليًا.</p><p>موعد المتابعة مع الطبيب: اكتبه في جدول المواعيد وفي كارت التواصل.</p></div><div id="cv"></div>'},
+{id:'settings',ic:'⚙️',t:'إعدادات الصفحة',d:'لأدمن الصفحة فقط',
+ b:'<div id="st1"></div>'},
+{id:'account',ic:'👤',t:'حساب المريض',d:'سجّل بياناتك للمتابعة معنا',
+ b:'<div id="reg" class="panel"><p>جارٍ التحميل…</p></div><div id="al"></div><div id="staff"></div>'}
+];
+</script>
+<script>
+var NOACCT='يرجى تسجيل حسابك أولًا. <a href="#account">إنشاء حساب المريض</a>';
+var FEVER=38;
+var SYM=[['chest','ألم صدر مفاجئ',1],['sob','ضيق في النفس',1],['fever','ارتفاع الحرارة',1],['disch','إفرازات من الجرح',1],['palp','خفقان',1],['wpain','ألم بسيط في الجرح',0],['tired','تعب عام',0],['cough','سعال',0]];
+var VIDS={wv:['welcome','ما هي الحقيبة الإلكترونية وأهدافها'],rcv:['recovery','التعافي بعد جراحة القلب المفتوح'],wdv:['wound','العناية بالجرح'],mv:['meds','الأدوية وجدول المواعيد'],nv:['nutrition','التغذية الصحية'],av:['activity','النشاط والحركة'],bv:['breathing','تمارين التنفس'],dv:['danger','علامات الخطر'],cv:['contact','متابعة المريض وطرق التواصل'],rv:['rating','مدى الاستفادة من الحقيبة']};
+var ME=null,POLL=null,WTIMER=null;
+
+/* ---------- أدوات ---------- */
+function $(i){return document.getElementById(i)}
+function mk(tag,txt,cls){var n=document.createElement(tag);if(txt!=null&&txt!=='')n.textContent=txt;if(cls)n.className=cls;return n}
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);if(v===null)localStorage.removeItem(k);else localStorage.setItem(k,v)}catch(e){return null}}
+function dstr(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2)}
+function today(){return dstr(new Date())}
+function ptok(){return ls('hc_p')}
+function staff(){
+ var t=ls('hc_s');if(!t)return null;
+ try{var p=JSON.parse(atob(t.split('.')[0].replace(/-/g,'+').replace(/_/g,'/')));if(p.exp>Date.now())return {t:t,role:p.role,u:p.u}}catch(e){}
+ ls('hc_s',null);return null}
+async function api(a,body,tok){
+ var h={'Content-Type':'application/json'};if(tok)h.Authorization='Bearer '+tok;
+ var j;
+ try{var r=await fetch('/api/app?a='+a,{method:'POST',headers:h,body:JSON.stringify(body||{})});
+  try{j=await r.json()}catch(e){j={error:'خطأ في الخادم'}}
+  j.code=r.status;
+  if(r.status===401&&tok){if(tok===ptok())ls('hc_p',null);if(staff()&&tok===staff().t)ls('hc_s',null)}
+ }catch(e){j={error:'تعذّر الاتصال بالخادم',code:0}}
+ return j}
+async function getMe(){
+ if(!ptok())return null;
+ if(!ME)ME=api('me',{},ptok());
+ var r=await ME;if(!r.ok){ME=null;return null}return r}
+function field(label,id,attrs){return '<label>'+label+'<input id="'+id+'" '+(attrs||'')+'></label>'}
+function mountOne(k){
+ var el=$(k);if(!el||!VIDS[k])return;
+ /* Avoid adding the same player twice if the user revisits a section. */
+ if(el.querySelector && el.querySelector('[data-hc-video-player="'+k+'"]'))return;
+ var p=mk('div','','panel');p.appendChild(mk('h3',VIDS[k][1]));
+ var v=document.createElement('video');
+ v.controls=true;v.setAttribute('playsinline','');v.setAttribute('webkit-playsinline','');
+ v.preload='metadata';v.setAttribute('controlsList','nodownload');
+ v.style.cssText='width:100%;max-width:640px;display:block;margin:0 auto;border-radius:10px;background:#000;min-height:180px';
+ v.setAttribute('data-hc-video-player',k);
+ /* document.baseURI supports both a root GitHub Pages site and project subpaths. */
+ var videoUrl=new URL('videos/'+encodeURIComponent(VIDS[k][0])+'.mp4',document.baseURI).href;
+ var msg=mk('p','','err');msg.style.cssText='display:none;margin:10px 0;text-align:center';
+ var link=mk('a','تشغيل الفيديو في نافذة مستقلة');link.href=videoUrl;link.target='_blank';link.rel='noopener noreferrer';
+ msg.appendChild(document.createTextNode('تعذّر تشغيل الفيديو داخل الصفحة. '));msg.appendChild(link);
+ v.addEventListener('error',function(){
+   var code=v.error?v.error.code:'غير معروف';
+   msg.firstChild.textContent='تعذّر تشغيل الفيديو داخل الصفحة (رمز '+code+'). ';
+   msg.style.display='block';
+ });
+ v.addEventListener('loadedmetadata',function(){msg.style.display='none'});
+ var source=document.createElement('source');source.src=videoUrl;source.type='video/mp4';
+ v.appendChild(source);
+ p.appendChild(v);p.appendChild(msg);el.appendChild(p);
+ /* Start loading only after the player is attached and its error handler is ready. */
+ v.load();
+}
+function mountVids(){for(var k in VIDS)mountOne(k)}
+
+/* ---------- حساب المريض ---------- */
+function profFields(withPhone,withPw,pwLabel){
+ return field('اسم المريض','f_name','autocomplete="name"')+(withPhone?field('رقم التليفون','f_phone','type="tel" dir="ltr" autocomplete="tel"'):'')+field('البريد الإلكتروني','f_email','type="email" dir="ltr" autocomplete="email"')+field('السن','f_age','type="number" min="1" max="120" inputmode="numeric"')+field('اسم الجراح المعالج','f_surgeon','')+field('تاريخ العملية','f_date','type="date" dir="ltr"')+field('الوقت اللازم للوصول إلى أقرب مستشفى (بالدقائق)','f_min','type="number" min="1" max="600" inputmode="numeric"')+(withPw?field(pwLabel,'f_pw','type="password" autocomplete="new-password"'):'')}
+function readProf(){return {name:$('f_name').value,phone:$('f_phone')?$('f_phone').value:undefined,email:$('f_email').value,age:$('f_age').value,surgeon:$('f_surgeon').value,surgeryDate:$('f_date').value,hospitalMin:$('f_min').value,password:$('f_pw')?$('f_pw').value:undefined}}
+function fillProf(p){$('f_name').value=p.name||'';if($('f_phone'))$('f_phone').value=p.phone||'';$('f_email').value=p.email||'';$('f_age').value=p.age||'';$('f_surgeon').value=p.surgeon||'';$('f_date').value=p.surgeryDate||'';$('f_min').value=p.hospitalMin||''}
+async function reg(){
+ var box=$('reg'),me=await getMe();
+ if(me)showProfile(box,me.profile);else authForm(box,'new')}
+function authForm(box,mode){
+ box.innerHTML='<div style="display:flex;gap:8px;margin-bottom:8px"><button class="btn" id="tn" style="margin:0">حساب جديد</button><button class="btn" id="tl" style="margin:0">دخول</button></div><div id="af"></div>';
+ function paint(){
+  $('tn').style.background=mode==='new'?'var(--brand)':'var(--mute)';$('tl').style.background=mode==='new'?'var(--mute)':'var(--brand)';
+  var af=$('af');
+  if(mode==='new'){
+   af.innerHTML='<p>أنشئ حسابك لحفظ أدويتك وأعراضك ومتابعتنا لك. تحتاج فقط رقم تليفونك وكلمة سر.</p>'+profFields(true,true,'كلمة السر (6 أحرف على الأقل)')+'<p class="err" id="aer"></p><button class="btn" id="asv">إنشاء الحساب</button>';
+   $('asv').onclick=async function(){var b=$('asv');b.disabled=true;var r=await api('register',readProf());b.disabled=false;
+    if(r.ok){ls('hc_p',r.token);route()}else $('aer').textContent=r.error||'تعذّر إنشاء الحساب'}
+  }else{
+   af.innerHTML='<p>ادخل برقم التليفون وكلمة السر.</p>'+field('رقم التليفون','l_phone','type="tel" dir="ltr" autocomplete="tel"')+field('كلمة السر','l_pw','type="password" autocomplete="current-password"')+'<p class="err" id="aer"></p><button class="btn" id="asv">دخول</button>';
+   $('asv').onclick=async function(){var b=$('asv');b.disabled=true;var r=await api('login',{phone:$('l_phone').value,password:$('l_pw').value});b.disabled=false;
+    if(r.ok){ls('hc_p',r.token);route()}else $('aer').textContent=r.error||'تعذّر الدخول'}
+  }}
+ $('tn').onclick=function(){mode='new';paint()};$('tl').onclick=function(){mode='login';paint()};paint()}
+function showProfile(box,p){
+ box.innerHTML='<h3>حسابك مسجّل ✔</h3>';
+ [['الاسم',p.name],['التليفون',p.phone],['البريد الإلكتروني',p.email],['السن',p.age],['الجراح المعالج',p.surgeon],['تاريخ العملية',p.surgeryDate],['الوقت لأقرب مستشفى',p.hospitalMin+' دقيقة']].forEach(function(x){
+  var r=mk('div','','row');r.appendChild(mk('b',x[0]));var s=mk('span',x[1]);s.dir='auto';r.appendChild(s);box.appendChild(r)});
+ var ed=mk('button','تعديل البيانات','btn'),out=mk('button','تسجيل الخروج','btn');out.style.cssText='background:var(--mute);margin-inline-start:8px';
+ box.appendChild(ed);box.appendChild(out);
+ out.onclick=function(){ls('hc_p',null);route()};
+ ed.onclick=function(){
+  box.innerHTML='<h3>تعديل البيانات</h3>'+profFields(false,true,'كلمة سر جديدة (اختياري)')+'<p class="err" id="aer"></p><button class="btn" id="asv">حفظ</button> <button class="btn" id="acn" style="background:var(--mute)">إلغاء</button>';
+  fillProf(p);
+  $('acn').onclick=function(){showProfile(box,p)};
+  $('asv').onclick=async function(){var d=readProf();if(!d.password)delete d.password;var r=await api('update_profile',d,ptok());if(r.ok){ME=null;route()}else $('aer').textContent=r.error||'تعذّر الحفظ'}}}
+
+/* ---------- جدول الأدوية والمواعيد ---------- */
+async function lists(el){
+ var me=await getMe(),can=!!me,st={meds:me?(me.lists.meds||[]):[],appts:me?(me.lists.appts||[]):[]},EDIT={key:null,i:-1};
+ async function save(){var r=await api('save_lists',{meds:st.meds,appts:st.appts},ptok());if(!r.ok)throw new Error(r.error||'تعذّر الحفظ')}
+ function sec(key,title,heads,ph,type){
+  var p=mk('div','','panel'),w=mk('div','','scroll'),t=mk('table'),tr=mk('tr'),er=mk('p','','err');
+  p.appendChild(mk('h3',title));
+  heads.concat(key==='meds'?['تم اليوم','']:['']).forEach(function(h){tr.appendChild(mk('th',h))});t.appendChild(tr);
+  if(!st[key].length){var e=mk('tr'),c=mk('td','لا توجد بيانات بعد');c.colSpan=5;e.appendChild(c);t.appendChild(e)}
+  st[key].forEach(function(r,i){
+   if(EDIT.key===key&&EDIT.i===i){
+    var erow=mk('tr'),inps=[r.a,r.b,r.c].map(function(v,k){var td=mk('td'),n=mk('input');n.value=v||'';n.style.cssText='margin:0;min-width:90px';if(k===0&&type){n.type=type;n.dir='ltr'}td.appendChild(n);erow.appendChild(td);return n});
+    if(key==='meds')erow.appendChild(mk('td'));
+    var etd=mk('td'),ok=mk('button','حفظ','btn'),cn=mk('button','إلغاء','btn');
+    ok.style.cssText='margin:0 0 4px;padding:4px 10px;font-size:13px';cn.style.cssText='margin:0;padding:4px 10px;font-size:13px;background:var(--mute)';
+    ok.onclick=async function(){
+     if(!inps[0].value.trim()){er.textContent='أكمل الخانة الأولى';return}
+     var old={a:r.a,b:r.b,c:r.c};r.a=inps[0].value.trim().slice(0,80);r.b=inps[1].value.trim().slice(0,80);r.c=inps[2].value.trim().slice(0,120);
+     try{await save();EDIT={key:null,i:-1};draw()}catch(x){r.a=old.a;r.b=old.b;r.c=old.c;er.textContent=x.message}};
+    cn.onclick=function(){EDIT={key:null,i:-1};draw()};
+    etd.appendChild(ok);etd.appendChild(cn);erow.appendChild(etd);t.appendChild(erow);return}
+   var row=mk('tr');[r.a,r.b,r.c].forEach(function(v){row.appendChild(mk('td',v||'—'))});
+   if(key==='meds'){var tc=mk('td'),cb=document.createElement('input'),t0=today();cb.type='checkbox';cb.style.cssText='width:24px;height:24px;margin:0;padding:0';cb.setAttribute('aria-label','تم تناول الجرعة اليوم');cb.checked=(r.d||[]).indexOf(t0)>-1;
+    cb.onchange=async function(){var old=(r.d||[]).slice(),arr=old.slice(),k=arr.indexOf(t0);if(cb.checked&&k<0)arr.push(t0);if(!cb.checked&&k>-1)arr.splice(k,1);r.d=arr.slice(-40);
+     try{await save()}catch(x){r.d=old;cb.checked=!cb.checked;er.textContent=x.message}};tc.appendChild(cb);row.appendChild(tc)}
+   var td=mk('td'),b=mk('button','حذف','btn'),eb=mk('button','تعديل','btn');b.style.cssText='margin:0;padding:4px 10px;font-size:13px;background:var(--red)';eb.style.cssText='margin:0 0 4px;padding:4px 10px;font-size:13px;background:var(--mute);display:block';eb.onclick=function(){EDIT={key:key,i:i};draw()};td.appendChild(eb);
+   b.onclick=async function(){var old=st[key].slice();st[key].splice(i,1);try{await save();draw()}catch(x){st[key]=old;er.textContent=x.message}};
+   td.appendChild(b);row.appendChild(td);t.appendChild(row)});
+  w.appendChild(t);p.appendChild(w);
+  var f=mk('div');f.style.cssText='display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin-top:12px';
+  var ins=ph.map(function(h,i){var n=mk('input');n.placeholder=h;n.setAttribute('aria-label',h);if(i===0&&type){n.type=type;n.dir='ltr'}f.appendChild(n);return n});
+  p.appendChild(f);
+  var ad=mk('button','إضافة','btn');
+  ad.onclick=async function(){
+   if(!can){er.innerHTML=NOACCT;return}
+   if(!ins[0].value.trim()){er.textContent='أكمل الخانة الأولى';return}
+   if(st[key].length>=50){er.textContent='وصلت للحد الأقصى (50)';return}
+   st[key].push({a:ins[0].value.trim().slice(0,80),b:ins[1].value.trim().slice(0,80),c:ins[2].value.trim().slice(0,120),s:today(),d:[]});
+   try{await save();draw()}catch(x){st[key].pop();er.textContent=x.message}};
+  p.appendChild(ad);p.appendChild(er);return p}
+ function draw(){
+  el.innerHTML='';if(!can){var bn=mk('p','','err');bn.innerHTML=NOACCT;el.appendChild(bn)}else{var sv=mk('p','✔ أدويتك ومواعيدك محفوظة في حسابك وتظهر كلما دخلت، ولا تحتاج لإضافتها من جديد. يمكنك تعديلها أو حذفها في أي وقت.');sv.style.cssText='color:var(--mute);font-size:14px;margin:0 0 8px';el.appendChild(sv)}
+  el.appendChild(sec('meds','جدول الأدوية',['الدواء','الجرعة','الوقت'],['اسم الدواء','الجرعة','الوقت (مثال: 8 صباحًا)']));
+  el.appendChild(sec('appts','مواعيد المراجعة',['التاريخ','العيادة','ملاحظات'],['التاريخ','العيادة','ملاحظات'],'date'))}
+ draw()}
+
+/* ---------- تسجيل الأعراض ---------- */
+async function symptoms(el,sa){
+ var me=await getMe(),can=!!me,entries=me?(me.entries||[]):[];
+ var pn='<option value="">—</option>';for(var i=0;i<=10;i++)pn+='<option>'+i+'</option>';
+ var sty='width:100%;font:inherit;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:4px';
+ var cbs=SYM.map(function(s){return '<label style="display:flex;align-items:center;gap:10px;font-weight:400"><input type="checkbox" name="sy" value="'+s[0]+'" style="width:22px;height:22px;margin:0;padding:0">'+s[1]+'</label>'}).join('');
+ el.innerHTML='<div class="panel"><h3>سجّل أعراضك اليوم</h3><p>أدخل قراءاتك واختر ما تشعر به. كل الخانات اختيارية.</p><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:0 10px"><label>الحرارة (°م)<input id="x1" type="number" step="0.1" inputmode="decimal" dir="ltr"></label><label>النبض<input id="x2" type="number" inputmode="numeric" dir="ltr"></label><label>الضغط (مثال 120/80)<input id="x3" dir="ltr"></label><label>الوزن (كجم)<input id="x4" type="number" step="0.1" inputmode="decimal" dir="ltr"></label></div><label>درجة الألم (من 0 إلى 10)<select id="x5" style="'+sty+'">'+pn+'</select></label><label>حالة الجرح<select id="x6" style="'+sty+'"><option value="ok">طبيعي</option><option value="red">احمرار</option><option value="disch">إفرازات</option></select></label><p style="font-weight:600;margin:14px 0 4px">ما الذي تشعر به؟</p>'+cbs+'<p class="err" id="ser"></p><button class="btn" id="sbtn">حفظ تسجيل اليوم</button></div><div id="sres"></div><div id="shist"></div>';
+ function hist(){
+  var h=$('shist');h.innerHTML='';if(!entries.length)return;
+  var p=mk('div','','panel');p.appendChild(mk('h3','آخر تسجيلاتي'));
+  entries.slice(-7).reverse().forEach(function(e){
+   var parts=[];if(e.temp!=null)parts.push('حرارة '+e.temp);if(e.pulse!=null)parts.push('نبض '+e.pulse);if(e.bp)parts.push('ضغط '+e.bp);if(e.weight!=null)parts.push('وزن '+e.weight);if(e.pain!=null)parts.push('ألم '+e.pain);if(e.sym&&e.sym.length)parts.push(e.sym.join('، '));
+   var r=mk('div','','row');r.appendChild(mk('b',e.date));r.appendChild(mk('span',(parts.join(' | ')||'بدون أعراض')+(e.alerts&&e.alerts.length?' ⚠️':'')));
+   if(e.alerts&&e.alerts.length)r.style.color='var(--red)';p.appendChild(r)});
+  h.appendChild(p)}
+ hist();
+ if(!can){var nb=mk('p','','err');nb.innerHTML=NOACCT;el.insertBefore(nb,el.firstChild)}
+ $('sbtn').onclick=async function(){
+  var er=$('ser');er.textContent='';
+  var tv=$('x1').value,t=parseFloat(tv),pu=$('x2').value?parseInt($('x2').value,10):null,wv=$('x4').value?parseFloat($('x4').value):null,pa=$('x5').value,wd=$('x6').value;
+  if(tv&&!(t>=30&&t<=45)){er.textContent='درجة الحرارة غير منطقية';return}
+  if(pu!=null&&!(pu>=20&&pu<=250)){er.textContent='قيمة النبض غير منطقية';return}
+  if(wv!=null&&!(wv>=20&&wv<=300)){er.textContent='قيمة الوزن غير منطقية';return}
+  var ch=[].slice.call(el.querySelectorAll('input[name=sy]:checked')).map(function(c){return c.value}),al=[];
+  SYM.forEach(function(s){if(ch.indexOf(s[0])>-1&&s[2])al.push(s[1])});
+  if(wd==='disch'&&al.indexOf('إفرازات من الجرح')<0)al.push('إفرازات من الجرح');
+  if(tv&&t>=FEVER&&al.indexOf('ارتفاع الحرارة')<0)al.push('ارتفاع الحرارة');
+  var saved=false,notified=false,msg='';
+  if(can){
+   var r=await api('save_log',{date:today(),temp:tv?t:null,pulse:pu,bp:$('x3').value,weight:wv,pain:pa===''?null:parseInt(pa,10),wound:wd,sym:ch},ptok());
+   if(r.ok){saved=true;notified=r.notified;entries=r.entries;al=r.alerts}else msg=r.error||'تعذّر الحفظ'}
+  var rs=$('sres');rs.innerHTML='';var p=mk('div','','panel');
+  if(al.length){
+   p.style.borderColor='var(--red)';p.style.borderWidth='2px';
+   var h=mk('h3','⚠️ علامة خطر: اتصل بالمستشفى أو اذهب للطوارئ فورًا');h.style.color='var(--red)';p.appendChild(h);
+   p.appendChild(mk('p','الأعراض: '+al.join('، ')));
+   p.appendChild(mk('p',notified?'تم تنبيه طاقم العمل.':(can?'تعذّر إرسال التنبيه لطاقم العمل، فاتصل بهم مباشرة الآن.':'لم يُرسل تنبيه لطاقم العمل لأن حسابك غير مسجل، فاتصل بهم مباشرة الآن.')));
+   var a1=mk('a','اتصل بالطوارئ 123','btn');a1.href='tel:123';a1.style.cssText='text-decoration:none;display:inline-block;background:var(--red);margin-inline-end:8px';
+   var a2=mk('a','اتصل بطاقم العمل','btn');a2.href='tel:01113467723';a2.style.cssText='text-decoration:none;display:inline-block';
+   p.appendChild(a1);p.appendChild(a2)
+  }else{
+   p.style.borderColor='#2e9e5b';p.style.borderWidth='2px';
+   var h2=mk('h3','✔ لا توجد علامات خطر');h2.style.color='#2e9e5b';p.appendChild(h2);
+   p.appendChild(mk('p','استمر في العناية اليومية وسجّل أعراضك غدًا. وإذا ظهر أي عرض مقلق اتصل بالمستشفى.'))}
+  if(!can){var np=mk('p','','err');np.innerHTML=NOACCT;p.appendChild(np)}
+  else if(!saved)p.appendChild(mk('p','تنبيه: '+msg,'err'));
+  rs.appendChild(p);hist();rs.scrollIntoView({behavior:'smooth',block:'nearest'})};
+ if(staff())staffPanels(sa)}
+function when(t){return new Date(t).toLocaleString('ar-EG')}
+function staffPanels(sa){
+ sa.innerHTML='<div class="panel" style="border-color:var(--red)"><h3 style="color:var(--red)">تنبيهات الخطر (لطاقم العمل)</h3><div id="al2">جارٍ التحميل…</div></div><div class="panel"><h3>آخر تسجيلات المرضى</h3><div id="lg">جارٍ التحميل…</div></div>';
+ async function load(){
+  var a=await api('alerts',{},staff()&&staff().t),p=await api('patients',{},staff()&&staff().t),b=$('al2'),g=$('lg');if(!b||!g)return;
+  b.innerHTML='';g.innerHTML='';
+  if(!a.ok){b.textContent=a.error||'تعذّر التحميل';return}
+  if(!a.alerts.length)b.textContent='لا توجد تنبيهات.';
+  a.alerts.forEach(function(v){var r=mk('div','','row');r.style.cssText='flex-direction:column;'+(v.ack?'':'background:rgba(214,40,57,.1);border-radius:8px;padding:8px');
+   r.appendChild(mk('b',v.name||'مريض'));
+   if(v.phone){var l=mk('a',v.phone);l.href='tel:'+v.phone;l.dir='ltr';l.style.textAlign='right';r.appendChild(l)}
+   r.appendChild(mk('span','الأعراض: '+(v.symptoms||[]).join('، ')));r.appendChild(mk('span',when(v.at)));
+   if(!v.ack){var bt=mk('button','تم الاطلاع','btn');bt.style.cssText='margin:6px 0 0;padding:4px 12px;font-size:14px;align-self:flex-start';bt.onclick=async function(){await api('ack',{id:v.id},staff().t);load();watchNow()};r.appendChild(bt)}else r.appendChild(mk('small','تم الاطلاع عليه'));
+   b.appendChild(r)});
+  if(p.ok){if(!p.patients.length)g.textContent='لا توجد تسجيلات بعد.';
+   p.patients.forEach(function(v){var e=v.lastLog;if(!e)return;var parts=[];if(e.temp!=null)parts.push('حرارة '+e.temp);if(e.pulse!=null)parts.push('نبض '+e.pulse);if(e.bp)parts.push('ضغط '+e.bp);if(e.weight!=null)parts.push('وزن '+e.weight);if(e.pain!=null)parts.push('ألم '+e.pain);if(e.sym&&e.sym.length)parts.push(e.sym.join('، '));
+    var r=mk('div','','row');r.style.flexDirection='column';if(e.alerts&&e.alerts.length)r.style.color='var(--red)';
+    r.appendChild(mk('b',v.name+' — '+e.date+(e.alerts&&e.alerts.length?' ⚠️':'')));r.appendChild(mk('span',parts.join(' | ')||'بدون أعراض'));g.appendChild(r)})}}
+ load();POLL=setInterval(load,60000)}
+
+/* ---------- الاستبيان ---------- */
+function lockedSurvey(){return '<div class="panel"><h3>استبيان مدى الاستفادة</h3><p>شاركنا رأيك في الحقيبة بعد تجربتها. يفتح الاستبيان للمرضى المسجلين بعد مرور يومين على إنشاء الحساب.</p><button class="btn" disabled style="opacity:.5;cursor:not-allowed">فتح الاستبيان</button><p class="err">'+NOACCT+'</p></div>'}
+async function ratingForm(el){
+ if(!ptok()){el.innerHTML=lockedSurvey();return}
+ var r=await api('survey',{},ptok());
+ if(!r.ok){el.innerHTML=lockedSurvey();return}
+ if(!r.eligible){var h=Math.ceil(r.remainingMs/3600000),txt=h>=24?Math.floor(h/24)+' يوم و'+(h%24)+' ساعة':h+' ساعة';
+  el.innerHTML='<div class="panel"><h3>استبيان مدى الاستفادة</h3><p>حسابك مسجّل. يفتح الاستبيان بعد مرور يومين على التسجيل، لتتمكن من تجربة الحقيبة أولًا.</p><p style="color:var(--brand);font-weight:800">المتبقي: '+txt+' تقريبًا</p></div>';return}
+ var p=mk('div','','panel');p.appendChild(mk('h3','استبيان مدى الاستفادة'));p.appendChild(mk('p','شكرًا لاستخدامك الحقيبة. نرجو منك تعبئة الاستبيان لنعرف مدى استفادتك منها.'));
+ var a=mk('a','فتح الاستبيان','btn');a.href=/^https:\/\//.test(r.url||'')?r.url:'#';a.target='_blank';a.rel='noopener';a.style.cssText='text-decoration:none;display:inline-block';a.onclick=function(){ls('hc_sv','1')};
+ p.appendChild(a);el.appendChild(p)}
+
+/* ---------- إعدادات الصفحة (طاقم العمل) ---------- */
+function pwTool(box,action,idObj){
+ var b=mk('button','كلمة سر جديدة','btn');b.style.cssText='margin:0 0 6px;padding:4px 12px;font-size:13px;background:var(--mute)';
+ b.onclick=function(){
+  var i=mk('input');i.type='password';i.placeholder='كلمة السر الجديدة';i.autocomplete='new-password';i.style.cssText='width:170px;display:inline-block;margin:0 0 6px 6px';
+  var ok=mk('button','حفظ','btn');ok.style.cssText='margin:0 0 6px;padding:4px 12px;font-size:13px';var m=mk('small');m.style.color='var(--red)';
+  ok.onclick=async function(){var r=await api(action,Object.assign({password:i.value},idObj),staff()&&staff().t);if(r.ok){box.innerHTML='';box.appendChild(mk('small','تم تغيير كلمة السر ✔'))}else m.textContent=r.error||'تعذّر'};
+  box.innerHTML='';box.appendChild(i);box.appendChild(ok);box.appendChild(m)};
+ box.appendChild(b)}
+
+async function settings(el){
+ var s=staff();
+ if(!s){
+  el.innerHTML='<div class="panel"><h3>دخول طاقم العمل</h3><p>هذه الصفحة لطاقم عمل الصفحة فقط.</p>'+field('اسم المستخدم','s_u','dir="ltr" autocomplete="username"')+field('كلمة السر','s_p','type="password" autocomplete="current-password"')+'<p class="err" id="ser2"></p><button class="btn" id="sgo">دخول</button></div>';
+  $('sgo').onclick=async function(){var r=await api('staff_login',{username:$('s_u').value,password:$('s_p').value});
+   if(r.ok){ls('hc_s',r.token);route();watchNow()}else $('ser2').textContent=r.error||'تعذّر الدخول'};
+  return}
+ var own=s.role==='owner';el.innerHTML='';
+ var top=mk('div','','panel');top.appendChild(mk('h3','مرحبًا '+s.u+(own?' (المصمم / المالك)':' (أدمن)')));
+ var out=mk('button','تسجيل خروج الطاقم','btn');out.style.background='var(--mute)';out.onclick=function(){ls('hc_s',null);route();watchNow()};top.appendChild(out);pushControl(top,s.t);el.appendChild(top);
+
+ var pp=mk('div','','panel');pp.appendChild(mk('h3','المرضى المسجلون'));var pb=mk('div','جارٍ التحميل…');pp.appendChild(pb);el.appendChild(pp);
+ async function loadPatients(){
+  var r=await api('patients',{},s.t);pb.innerHTML='';
+  if(!r.ok){pb.textContent=r.error||'تعذّر التحميل';return}
+  if(!r.patients.length){pb.textContent='لا يوجد مرضى مسجلون.';return}
+  r.patients.forEach(function(v){
+   var row=mk('div','','row'),info=mk('span',v.name+' — '+v.phone),act=mk('span'),det=mk('div');
+   var vb=mk('button','عرض','btn');vb.style.cssText='margin:0 0 0 6px;padding:4px 12px;font-size:14px';
+   vb.onclick=async function(){if(det.textContent||det.firstChild){det.innerHTML='';return}
+    var d=await api('patient_detail',{id:v.id},s.t);if(!d.ok){det.textContent=d.error;return}
+    var q=d.profile;var lines=['البريد: '+q.email,'السن: '+q.age,'الجراح: '+q.surgeon,'تاريخ العملية: '+q.surgeryDate,'الوقت لأقرب مستشفى: '+q.hospitalMin+' دقيقة',
+     'الأدوية: '+((d.lists.meds||[]).map(function(m){return m.a+' '+(m.b||'')+' '+(m.c||'')}).join('، ')||'—'),
+     'المواعيد: '+((d.lists.appts||[]).map(function(m){return m.a+' '+(m.b||'')}).join('، ')||'—'),
+     'آخر الأعراض: '+((d.entries.slice(-3).map(function(e){return e.date+(e.alerts.length?' ⚠️ '+e.alerts.join('/'):' بدون خطر')})).join('، ')||'—')];
+    det.style.cssText='width:100%;font-size:14px;color:var(--mute)';lines.forEach(function(l){det.appendChild(mk('div',l))})};
+   act.appendChild(vb);
+   if(own){var db=mk('button','حذف صفحة المريض','btn');db.style.cssText='margin:0;padding:4px 12px;font-size:14px;background:var(--red)';
+    db.onclick=function(){act.innerHTML='';var c=mk('button','تأكيد الحذف النهائي','btn'),n=mk('button','إلغاء','btn');c.style.cssText='margin:0 0 0 6px;padding:4px 12px;font-size:14px;background:var(--red)';n.style.cssText='margin:0;padding:4px 12px;font-size:14px;background:var(--mute)';
+     n.onclick=function(){act.innerHTML='';act.appendChild(vb);act.appendChild(db)};
+     c.onclick=async function(){c.disabled=true;var d=await api('delete_patient',{id:v.id},s.t);if(d.ok)loadPatients();else act.textContent=d.error||'تعذّر الحذف'};
+     act.appendChild(c);act.appendChild(n)};act.appendChild(db)}
+   row.appendChild(info);row.appendChild(act);pb.appendChild(row);if(own){var tl=mk('div');pwTool(tl,'reset_patient_password',{id:v.id});pb.appendChild(tl)}pb.appendChild(det)})}
+ loadPatients();
+ if(!own){var lk=mk('div','','panel');lk.appendChild(mk('h3','إضافة أدمن / حذف أدمن / حذف صفحات المرضى'));lk.appendChild(mk('p','هذه الخيارات للمصمم يوسف ممدوح فقط.','err'));el.appendChild(lk);return}
+ var ap=mk('div','','panel');ap.appendChild(mk('h3','إدارة الأدمن (طاقم العمل)'));var ab=mk('div','جارٍ التحميل…');ap.appendChild(ab);
+ ap.insertAdjacentHTML('beforeend','<p style="font-weight:600;margin:14px 0 0">إضافة أدمن جديد</p>'+field('اسم المستخدم (إنجليزي)','n_u','dir="ltr" autocomplete="off"')+field('اسم الأدمن','n_n','')+field('كلمة السر (8 أحرف على الأقل)','n_p','type="password" autocomplete="new-password"')+'<p class="err" id="ner"></p><button class="btn" id="nadd">إضافة أدمن</button>');
+ el.appendChild(ap);
+ async function loadAdmins(){
+  var r=await api('admins',{},s.t);ab.innerHTML='';if(!r.ok){ab.textContent=r.error;return}
+  if(!r.admins.length)ab.textContent='لا يوجد أدمن مضافون.';
+  r.admins.forEach(function(a){var row=mk('div','','row'),act=mk('span');row.appendChild(mk('span',a.name+' ('+a.username+')'));
+   var db=mk('button','حذف أدمن','btn');db.style.cssText='margin:0;padding:4px 12px;font-size:14px;background:var(--red)';
+   db.onclick=function(){act.innerHTML='';var c=mk('button','تأكيد الحذف','btn'),n=mk('button','إلغاء','btn');c.style.cssText='margin:0 0 0 6px;padding:4px 12px;font-size:14px;background:var(--red)';n.style.cssText='margin:0;padding:4px 12px;font-size:14px;background:var(--mute)';
+    n.onclick=function(){act.innerHTML='';act.appendChild(db)};c.onclick=async function(){await api('delete_admin',{username:a.username},s.t);loadAdmins()};act.appendChild(c);act.appendChild(n)};
+   act.appendChild(db);row.appendChild(act);ab.appendChild(row);var tl=mk('div');pwTool(tl,'reset_admin_password',{username:a.username});ab.appendChild(tl)})}
+ loadAdmins();
+ var au=mk('div','','panel');au.appendChild(mk('h3','سجل النشاط (للمالك فقط)'));
+ var an=mk('small','يسجّل من وصل إلى بيانات المرضى وما فعله، دون تسجيل محتوى البيانات الطبية. يحتفظ بآخر 500 حدث.');an.style.color='var(--mute)';au.appendChild(an);
+ var ab2=mk('div','جارٍ التحميل…');ab2.style.marginTop='8px';au.appendChild(ab2);
+ var arf=mk('button','تحديث','btn');arf.style.cssText='margin:8px 0 0;padding:4px 14px;font-size:14px';au.appendChild(arf);el.appendChild(au);
+ var EVL={login_ok:'دخول طاقم العمل',login_fail:'محاولة دخول فاشلة',view_patient:'فتح بيانات مريض',ack:'اطّلع على تنبيه خطر',ack_event:'اطّلع على استبيان جديد',add_admin:'إضافة أدمن',delete_admin:'حذف أدمن',reset_admin_pw:'تغيير كلمة سر أدمن',reset_patient_pw:'تغيير كلمة سر مريض',delete_patient:'حذف صفحة مريض'};
+ async function loadAudit(){
+  var rs=await Promise.all([api('audit',{},s.t),api('patients',{},s.t)]),r=rs[0],p=rs[1];ab2.innerHTML='';
+  if(!r.ok){ab2.textContent=r.error||'تعذّر التحميل';return}
+  var names={};(p.patients||[]).forEach(function(x){names[x.id]=x.name});
+  if(!r.events.length){ab2.textContent='لا توجد أحداث بعد.';return}
+  r.events.forEach(function(e){
+   var tg='';if(e.tg)tg=names[e.tg]||(/^[a-f0-9]{16}$/.test(e.tg)?'مريض محذوف'+(e.x?' (…'+e.x+')':''):e.tg);
+   var row=mk('div','','row');row.style.flexDirection='column';
+   var b=mk('b',(EVL[e.ev]||e.ev)+(tg?' — '+tg:''));if(e.ev==='login_fail'||e.ev==='delete_patient'||e.ev==='delete_admin')b.style.color='var(--red)';
+   row.appendChild(b);row.appendChild(mk('small',(e.a||'غير معروف')+(e.r==='owner'?' (مالك)':'')+' | '+when(e.t)));ab2.appendChild(row)})}
+ arf.onclick=loadAudit;loadAudit();
+ $('nadd').onclick=async function(){var r=await api('add_admin',{username:$('n_u').value,name:$('n_n').value,password:$('n_p').value},s.t);
+  if(r.ok){$('n_u').value='';$('n_n').value='';$('n_p').value='';$('ner').textContent='';loadAdmins()}else $('ner').textContent=r.error||'تعذّر الإضافة'}}
+
+/* ---------- رسائل تحذيرية (أسفل الصفحة الرئيسية) ---------- */
+function watchNow(){
+ clearInterval(WTIMER);var s=staff(),btn=$('wbtn'),box=$('wbox');
+ var old=$('gset');if(old)old.remove();
+ if(!s){
+  btn.style.display='inline-block';$('wn').textContent='🔒';box.style.display='none';var op=false;
+  btn.onclick=function(){op=!op;box.style.display=op?'block':'none';if(!op)return;
+   box.innerHTML='<b style="display:block;margin:4px 0;color:var(--red)">الرسائل التحذيرية لطاقم العمل فقط</b>'+field('اسم المستخدم','w_u','dir="ltr" autocomplete="username"')+field('كلمة السر','w_p','type="password" autocomplete="current-password"')+'<p class="err" id="wer"></p><button class="btn" id="wgo" style="margin:6px 0 0">دخول</button>';
+   $('wgo').onclick=async function(){var r=await api('staff_login',{username:$('w_u').value,password:$('w_p').value});if(r.ok){ls('hc_s',r.token);route();watchNow()}else $('wer').textContent=r.error||'تعذّر الدخول'};
+   if(box.scrollIntoView)box.scrollIntoView({behavior:'smooth',block:'nearest'})};
+  return}
+ box.style.display='none';btn.style.display='inline-block';
+ $('grid').insertAdjacentHTML('beforeend','<a id="gset" class="item" href="#settings"><span class="ic">⚙️</span><span>إعدادات الصفحة<small>لطاقم العمل فقط</small></span></a>');
+ var open=false,hopen=false,data={alerts:[],missed:[],surveys:[]};
+ btn.onclick=function(){open=!open;box.style.display=open?'block':'none';if(open)box.scrollIntoView({behavior:'smooth',block:'nearest'})};
+function when2(t){return when(t)}
+ async function loadHist(hb){
+  var r=await api('history',{},s.t);hb.innerHTML='';
+  var n=mk('small','السجل لا يُمسح عند الاطلاع، ويحفظ آخر 500 حدث.');n.style.color='var(--mute)';hb.appendChild(n);
+  if(!r.ok){hb.appendChild(mk('div',r.error||'تعذّر التحميل'));return}
+  if(!r.events.length){hb.appendChild(mk('div','لا توجد أحداث بعد.'));return}
+  r.events.forEach(function(e){var row=mk('div','','row');row.style.cssText='flex-direction:column;border-bottom:1px solid var(--line);padding:6px 0';
+   var who=e.patient?e.patient.name:(e.id?'مريض محذوف':'');
+   var b=mk('b',e.type==='alert'?'⚠️ علامة خطر — '+who:e.type==='missed'?'💊 جرعات فائتة — '+who:'📝 استبيان جديد');if(e.type==='alert')b.style.color='var(--red)';row.appendChild(b);
+   row.appendChild(mk('span',e.type==='alert'?'الأعراض: '+(e.symptoms||[]).join('، '):e.type==='missed'?'يوم '+e.date+': '+(e.items||[]).join('، '):'الإجمالي '+(e.n||'')));
+   row.appendChild(mk('small',when(e.t)+(e.ack?' · اطّلع عليه '+(e.by||'')+' '+when(e.ackAt):(e.type==='missed'?'':' · لم يُراجع'))));
+   if(e.patient&&e.patient.phone){var a=mk('a',e.patient.phone);a.href='tel:'+e.patient.phone;a.dir='ltr';a.style.textAlign='right';row.appendChild(a)}
+   hb.appendChild(row)})}
+ function head(t){var h=mk('b',t);h.style.cssText='display:block;margin:10px 0 4px;color:var(--red)';return h}
+ function render(){
+  $('wn').textContent=(data.alerts.length+data.missed.length+(data.surveys||[]).length);box.innerHTML='';
+  box.appendChild(head('علامات خطر جديدة'));if(!data.alerts.length)box.appendChild(mk('div','لا توجد علامات خطر جديدة.'));
+  data.alerts.forEach(function(v){var r=mk('div','','row');r.style.cssText='flex-direction:column;background:rgba(214,40,57,.1);border-radius:8px;padding:8px;margin-bottom:6px';
+   r.appendChild(mk('b',v.name||'مريض'));if(v.phone){var a=mk('a',v.phone);a.href='tel:'+v.phone;a.dir='ltr';a.style.textAlign='right';r.appendChild(a)}
+   r.appendChild(mk('span','الأعراض: '+(v.symptoms||[]).join('، ')));r.appendChild(mk('span',when(v.at)));
+   var bt=mk('button','تم الاطلاع','btn');bt.style.cssText='margin:6px 0 0;padding:4px 12px;font-size:14px;align-self:flex-start';bt.onclick=async function(){await api('ack',{id:v.id},s.t);check()};r.appendChild(bt);box.appendChild(r)});
+  box.appendChild(head('جرعات دواء لم تُؤشَّر'));if(!data.missed.length)box.appendChild(mk('div','لا توجد جرعات منسية.'));
+  data.missed.forEach(function(m){var r=mk('div','','row');r.style.cssText='flex-direction:column;margin-bottom:6px';r.appendChild(mk('b',m.name||'مريض'));
+   if(m.phone){var a=mk('a',m.phone);a.href='tel:'+m.phone;a.dir='ltr';a.style.textAlign='right';r.appendChild(a)}
+   r.appendChild(mk('span','لم تُؤشَّر: '+m.items.join('، ')));box.appendChild(r)});
+  box.appendChild(head('استبيانات جديدة'));if(!(data.surveys||[]).length)box.appendChild(mk('div','لا توجد استبيانات جديدة.'));
+  (data.surveys||[]).forEach(function(v){var r=mk('div','','row');r.style.cssText='flex-direction:column;background:rgba(15,123,140,.12);border-radius:8px;padding:8px;margin-bottom:6px';
+   r.appendChild(mk('b','📝 تم تعبئة استبيان مدى الاستفادة (رقم '+v.n+')'));r.appendChild(mk('span',when(v.t)));
+   var bt=mk('button','تم الاطلاع','btn');bt.style.cssText='margin:6px 0 0;padding:4px 12px;font-size:14px;align-self:flex-start';bt.onclick=async function(){await api('ack_event',{eid:v.eid},s.t);check()};r.appendChild(bt);box.appendChild(r)});
+  var hh=mk('button',hopen?'إخفاء السجل المحفوظ':'عرض السجل المحفوظ','btn'),hb=mk('div');hh.style.cssText='margin:10px 0 0;padding:4px 14px;font-size:14px;background:var(--mute);display:block';
+  hh.onclick=function(){hopen=!hopen;render()};box.appendChild(hh);box.appendChild(hb);if(hopen)loadHist(hb);
+  var rf=mk('button','تحديث الآن','btn');rf.style.cssText='margin:8px 0 0;padding:4px 14px;font-size:14px';rf.onclick=check;box.appendChild(rf);pushControl(box,s.t)}
+ async function check(){var r=await api('warnings',{today:today(),hour:new Date().getHours()},s.t);if(r.ok){data=r;render()}else if(r.code===401){watchNow()}}
+ render();check();WTIMER=setInterval(check,60000)}
+
+/* ---------- تمرين التنفس ---------- */
+function brInit(){
+ var c=$('bc'),t=$('bt'),b=$('bb'),run=false,tm=null,i=0,ph=[['شهيق عبر الأنف',4,1],['احبس النفس',2,1],['زفير ببطء من الفم',6,.6]];
+ if(!c)return;
+ function step(){if(!run)return;var s=ph[i%3];i++;t.textContent=s[0];c.style.transition='transform '+s[1]+'s ease-in-out';c.style.transform='scale('+s[2]+')';tm=setTimeout(step,s[1]*1000)}
+ function stop(){run=false;clearTimeout(tm)}
+ window.brStop=stop;
+ b.onclick=function(){if(run){stop();c.style.transform='scale(.6)';t.textContent='جاهز';b.textContent='ابدأ التمرين'}else{run=true;i=0;b.textContent='إيقاف';step()}}}
+
+
+/* ---------- إشعاراتي (أعلى الصفحة الرئيسية للمريض) ---------- */
+function addDays(ds,n){var d=new Date(ds+'T00:00:00');d.setDate(d.getDate()+n);return dstr(d)}
+function diffDays(a,b){return Math.round((new Date(a+'T00:00:00')-new Date(b+'T00:00:00'))/86400000)}
+function isD(x){return /^\d{4}-\d{2}-\d{2}$/.test(String(x||''))}
+function buildNotifs(me){
+ var out=[],p=me.profile,L=me.lists||{meds:[],appts:[]},E=me.entries||[],t=today(),y=addDays(t,-1),h=new Date().getHours(),meds=L.meds||[],appts=L.appts||[],last=E.length?E[E.length-1]:null;
+ function add(l,text,link,lt){out.push({l:l,t:text,link:link,lt:lt})}
+ if(last&&last.alerts&&last.alerts.length&&isD(last.date)&&diffDays(t,last.date)<=1)add('r','علامة خطر مسجّلة ('+last.alerts.join('، ')+') بتاريخ '+last.date+': اتصل بالمستشفى أو اذهب للطوارئ فورًا. أقرب مستشفى لك يبعد نحو '+p.hospitalMin+' دقيقة.','tel:123','اتصل بالإسعاف 123');
+ if(last&&last.wound==='red'&&isD(last.date)&&diffDays(t,last.date)<=1)add('a','سجّلت احمرارًا في الجرح؛ أي تغيّر مقلق في الجرح يستدعي الاتصال بالمستشفى.');
+ var missY=meds.filter(function(m){return (!m.s||m.s<=y)&&(m.d||[]).indexOf(y)<0}).map(function(m){return m.a});
+ if(missY.length)add('a','فاتك تأشير جرعات أمس: '+missY.join('، ')+'. إن كنت لم تتناولها فتواصل مع الفريق الطبي.','#meds','جدول الأدوية');
+ var pend=meds.filter(function(m){return (m.d||[]).indexOf(t)<0}).map(function(m){return m.a});
+ if(pend.length)add(h>=20?'a':'i',(h>=20?'لم تؤشّر على جرعات اليوم: ':'تذكير: لا تنس تأشير جرعات اليوم: ')+pend.join('، '),'#meds','جدول الأدوية');
+ if(!last)add('a','لم تسجّل أعراضك بعد. سجّل قراءاتك وأعراضك اليوم.','#danger','تسجيل الأعراض');
+ else if(isD(last.date)&&last.date!==t){var d=diffDays(t,last.date);add(d>=2?'a':'i',d>=2?'لم تسجّل أعراضك منذ '+d+' أيام.':'لم تسجّل أعراضك اليوم بعد.','#danger','تسجيل الأعراض')}
+ appts.forEach(function(a){if(!isD(a.a))return;var d=diffDays(a.a,t);if(d<0||d>7)return;add(d<=1?'a':'i',(d===0?'موعدك اليوم':d===1?'موعدك غدًا':'موعدك بعد '+d+' أيام')+': '+(a.b||'مراجعة')+' ('+a.a+')'+(a.c?' - '+a.c:''))});
+ if(!meds.length)add('i','أضف أدويتك في جدول الأدوية لتصلك التذكيرات.','#meds','جدول الأدوية');
+ if(!appts.length)add('i','أضف موعد المراجعة القادم في جدول المواعيد.','#meds','جدول المواعيد');
+ var dd=isD(p.surgeryDate)?diffDays(t,p.surgeryDate):null;
+ if(dd!==null&&dd>=0&&dd<=30)add('i','اليوم رقم '+dd+' بعد العملية. أول 30 يومًا هي فترة المتابعة الأساسية: سجّل قراءاتك وأعراضك يوميًا والتزم بأدويتك.');
+ if(Date.now()-p.createdAt>=2*86400000&&!ls('hc_sv'))add('i','استبيان مدى الاستفادة متاح الآن.','#rating','فتح الاستبيان');
+ var w={r:0,a:1,i:2};out.sort(function(x,y2){return w[x.l]-w[y2.l]});
+ return out}
+function setBadge(n,red){var b=$('bdg');if(!b)return;b.textContent=n||'';b.style.display=n?'block':'none';b.className='bdg'+(red?' r':'')}
+async function notifs(){
+ var el=$('nbox');if(!el)return;
+ if(staff()&&!ptok()){setBadge(0);el.innerHTML='<p>هذه الخانة لإشعارات المرضى المسجلين. الرسائل التحذيرية لطاقم العمل في أسفل الصفحة الرئيسية.</p>';pushControl(el,staff().t);return}
+ var me=await getMe();el.innerHTML='';
+ if(!me){setBadge(0);el.innerHTML='<h3>🔔 إشعاراتي</h3><p>سجّل حسابك لتظهر هنا تنبيهاتك الخاصة وما يجب عليك فعله حسب بياناتك: أدويتك ومواعيدك وأعراضك.</p><a class="btn" style="text-decoration:none;display:inline-block" href="#account">إنشاء حساب / دخول</a>';return}
+ var list=buildNotifs(me),n=list.filter(function(x){return x.l!=='i'}).length;
+ setBadge(n,list.some(function(x){return x.l==='r'}));
+ var nl=await api('notif_log',{},ptok()),unread=nl.ok?nl.unread:0;
+ var tabs=mk('div'),b1=mk('button','الحالية'+(n?' ('+n+')':''),'btn'),b2=mk('button','السجل'+(unread?' ('+unread+' جديد)':''),'btn'),body=mk('div');
+ tabs.style.cssText='display:flex;gap:6px;margin-bottom:8px';
+ [b1,b2].forEach(function(b){b.style.cssText='margin:0;flex:1;padding:6px 8px;font-size:14px'});
+ tabs.appendChild(b1);tabs.appendChild(b2);el.appendChild(tabs);el.appendChild(body);
+ function cur(){
+  b1.style.background='var(--brand)';b2.style.background='var(--mute)';body.innerHTML='';
+  body.appendChild(mk('p',n?'لديك '+n+' تنبيه يحتاج انتباهك:':'لا توجد تنبيهات عاجلة.'));
+  var L=list.length?list:[{l:'g',t:'كل شيء على ما يرام اليوم ✔ استمر في العناية اليومية.'}];
+  L.forEach(function(x){var d=mk('div',x.t,'ni '+x.l);if(x.link){var a=mk('a',x.lt,'nl');a.href=x.link;d.appendChild(a)}body.appendChild(d)});
+  pushControl(body,ptok())}
+ async function logv(){
+  b2.style.background='var(--brand)';b1.style.background='var(--mute)';body.innerHTML='';
+  var r=await api('notif_log',{},ptok());
+  if(!r.ok){body.textContent=r.error||'تعذّر التحميل';return}
+  var note=mk('p','كل إشعاراتك محفوظة هنا ولا تُحذف عند الاطلاع عليها (آخر 200 إشعار).');note.style.cssText='font-size:13px;color:var(--mute)';body.appendChild(note);
+  if(r.unread){var ra=mk('button','تعليم الكل كمقروء','btn');ra.style.cssText='margin:0 0 8px;padding:4px 12px;font-size:13px';ra.onclick=async function(){await api('notif_read',{all:true},ptok());notifs()};body.appendChild(ra)}
+  if(!r.items.length){body.appendChild(mk('div','لا توجد إشعارات محفوظة بعد.'));return}
+  r.items.forEach(function(x){var d=mk('div','','ni '+x.l);if(x.read)d.style.opacity='.7';
+   d.appendChild(mk('div',x.t));var m=mk('small',when(x.at)+(x.read?' · تم الاطلاع':' · جديد'));m.style.color='var(--mute)';d.appendChild(m);
+   if(!x.read){var rb=mk('button','تم الاطلاع','btn');rb.style.cssText='margin:6px 0 0;padding:3px 10px;font-size:12px;display:block';rb.onclick=async function(){await api('notif_read',{nid:x.nid},ptok());logv()};d.appendChild(rb)}
+   body.appendChild(d)})}
+ b1.onclick=cur;b2.onclick=logv;cur()}
+function bellInit(){
+ var b=$('bell'),pop=$('npop');if(!b||!pop)return;
+ function close(){pop.style.display='none'}
+ b.onclick=function(){pop.style.display='flex';notifs()};
+ $('nx').onclick=close;pop.onclick=function(e){if(e.target===pop)close()}}
+
+/* ---------- إشعارات الجوال (اشتراك الجهاز) ---------- */
+function pushOK(){return typeof navigator!=='undefined'&&('serviceWorker' in navigator)&&('PushManager' in window)&&('Notification' in window)}
+function isIOS(){return typeof navigator!=='undefined'&&/iphone|ipad|ipod/i.test(navigator.userAgent||'')}
+function isStandalone(){try{return (window.matchMedia&&window.matchMedia('(display-mode: standalone)').matches)||(typeof navigator!=='undefined'&&navigator.standalone===true)}catch(e){return false}}
+function u8(b){var p='='.repeat((4-b.length%4)%4),s=(b+p).replace(/-/g,'+').replace(/_/g,'/'),r=atob(s),o=new Uint8Array(r.length);for(var i=0;i<r.length;i++)o[i]=r.charCodeAt(i);return o}
+async function pushControl(el,tok){
+ var box=mk('div','','ni');box.style.marginTop='10px';el.appendChild(box);
+ if(!pushOK()){box.textContent=(isIOS()&&!isStandalone())?'لتفعيل إشعارات الجوال على iPhone: افتح الموقع في Safari، اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية»، ثم افتح الموقع من الأيقونة وفعّل الإشعارات.':'هذا المتصفح لا يدعم إشعارات الجوال. جرّب Chrome على أندرويد.';return}
+ var reg=null,sub=null;
+ try{reg=await navigator.serviceWorker.register('/sw.js');await navigator.serviceWorker.ready;sub=await reg.pushManager.getSubscription()}catch(e){box.textContent='تعذّر تجهيز الإشعارات على هذا الجهاز.';return}
+ if(sub&&Notification.permission==='granted')api('push_subscribe',{sub:sub.toJSON(),silent:true},tok);
+ function paint(msg){
+  box.innerHTML='';
+  if(Notification.permission==='denied'){box.textContent='الإشعارات محظورة لهذا الموقع. فعّلها من إعدادات المتصفح ثم أعد المحاولة.';return}
+  box.appendChild(mk('div',sub?'📲 إشعارات الجوال مفعّلة ✔':'📲 فعّل إشعارات الجوال لتصلك التنبيهات المهمة حتى لو الموقع مغلق.'));
+  if(msg)box.appendChild(mk('div',msg,'err'));
+  var b=mk('button',sub?'إيقاف الإشعارات':'تفعيل إشعارات الجوال','btn');b.style.cssText='margin:6px 0 0;padding:4px 14px;font-size:14px';
+  b.onclick=sub?off:on;box.appendChild(b)}
+ async function on(){
+  var p=await Notification.requestPermission();if(p!=='granted'){paint('لم يتم السماح بالإشعارات.');return}
+  var k=await api('push_key',{});if(!k.ok){paint(k.error||'تعذّر التفعيل');return}
+  try{sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(k.key)})}catch(e){paint('تعذّر الاشتراك: '+e.message);return}
+  var r=await api('push_subscribe',{sub:sub.toJSON()},tok);if(!r.ok){paint(r.error||'تعذّر الحفظ');return}
+  paint()}
+ async function off(){var ep=sub&&sub.endpoint;try{await sub.unsubscribe()}catch(e){}sub=null;if(ep)await api('push_unsubscribe',{endpoint:ep},tok);paint()}
+ paint()}
+
+/* ---------- التنقل ---------- */
+$('grid').innerHTML=S.filter(function(s){return s.id!=='account'&&s.id!=='settings'}).map(function(s){return '<a class="item" href="#'+s.id+'"><span class="ic">'+s.ic+'</span><span>'+s.t+'<small>'+s.d+'</small></span></a>'}).join('');
+function route(){
+ ME=null;clearInterval(POLL);if(window.brStop)window.brStop();
+ var h=location.hash.replace('#',''),s=S.filter(function(x){return x.id===h})[0];
+ $('home').style.display=s?'none':'block';var np=$('npop');if(np)np.style.display='none';if(!s)notifs();$('sub').style.display=s?'block':'none';
+ if(s){$('st').textContent=s.t;$('sb').innerHTML=s.b;mountVids();
+  if(s.id==='account'){reg();lists($('al'))}
+  if(s.id==='meds')lists($('ml'));
+  if(s.id==='danger')symptoms($('sx'),$('sa'));
+  if(s.id==='rating')ratingForm($('rf'));
+  if(s.id==='settings')settings($('st1'));
+  if(s.id==='breathing')brInit()}
+ window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+
+/* ---------- الوضع الليلي والنهاري ---------- */
+function curTheme(){var t=document.documentElement.getAttribute('data-theme');if(t)return t;return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
+function paintTheme(){var b=$('thm');if(b){var d=curTheme()==='dark';b.textContent=d?'☀️':'🌙';b.setAttribute('aria-label',d?'التبديل إلى الوضع النهاري':'التبديل إلى الوضع الليلي')}}
+function initTheme(){var b=$('thm');if(!b)return;paintTheme();b.onclick=function(){var t=curTheme()==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',t);ls('hc_t',t);paintTheme()}}
+
+route();watchNow();initTheme();bellInit();
+
+</script>
+</body>
+</html>
